@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <title>achievement</title>
+  </head>
+
+  <body class="overflow-x-hidden" id="top">
+    <header class="px-7 py-4">
+      <nav class="flex justify-between items-center">
+        <img src="src/assets/logo.svg" alt="" />
+        <div
+          class="text-[16px] hidden lg:flex justify-center gap-7 items-center font-noto-sans"
+        >
+          <a href="#">買取品目</a>
+          <a href="#">選ばれる理由</a>
+          <a href="#">金相場</a>
+          <a href="#">買取実績</a>
+          <a href="#">コラム</a>
+          <a href="#">アクセス</a>
+          <a href="#">📞 0463-71-6678</a>
+          <a href="#" class="bg-bprimary p-2 text-wtext flex items-center gap-4"
+            >LINEで相談する
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-4 h-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M14 3h7v7m0-7L10 14m11 7H3V3"
+              />
+            </svg>
+            ></a
+          >
+        </div>
+        <button id="menuBtn" class="block lg:hidden">
+          <img src="src/assets/btn.png" alt="" />
+        </button>
+      </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 bg-dsecondary text-wtext z-50 translate-x-full transition-transform duration-300 lg:hidden overflow-y-auto"
+    >
+      <!-- Close -->
+      <div class="flex justify-end p-6">
+        <button id="closeBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-8 h-8"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M6 6l12 12M18 6L6 18"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 items-baseline text-center pb-16 text-[16px] font-noto-sans font-medium"
+      >
+        <!-- Top Links -->
+        <div class="space-y-5 text-lg font-medium">
+          <a href="/" class="block">ホーム</a>
+          <a href="#" class="block">アクセス</a>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="mt-14">
+          <a href="/about.html" class="text-bprimary tracking-widest mb-10"
+            >ABOUT</a
+          >
+
+          <div class="space-y-5 text-lg text-wtext">
+            <a href="#" class="block">ご挨拶</a>
+            <a href="#" class="block">選ばれる理由</a>
+            <a href="#" class="block">店舗のご案内</a>
+            <a href="#" class="block">コラム</a>
+          </div>
+        </div>
+
+        <!-- SERVICE -->
+        <div class="mt-14">
+          <p class="text-bprimary tracking-widest mb-3">SERVICE</p>
+
+          <div class="space-y-5 text-lg">
+            <a href="#" class="block">買取品目</a>
+            <a href="#" class="block">買取実績</a>
+            <a href="#" class="block">金相場</a>
+            <a href="#" class="block">よくあるご質問</a>
+          </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="mt-14">
+          <a href="/contact.html" class="text-bprimary tracking-widest mb-7"
+            >CONTACT</a
+          >
+
+          <div class="space-y-5 text-lg">
+            <a href="#" class="flex items-center justify-center gap-2">
+              LINEで相談する
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 3h7v7m0-7L10 14m11 7H3V3"
+                />
+              </svg>
+            </a>
+
+            <a href="#" class="block">お電話で相談する</a>
+
+            <a href="#" class="block">お問い合わせフォーム</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- hero -->
+    <section class="relative z-10 max-h-[365px] h-full">
+      <img
+        src="src/assets/hero.png"
+        class="absolute top-0 right-0 -z-10 lg:block hidden"
+        alt=""
+      />
+      <img
+        src="src/assets/cutlogo.png"
+        class="absolute top-0 right-0 -z-10 lg:hidden block"
+        alt=""
+      />
+      <div>
+        <p
+          class="font-noto-sans font-medium text-[14px] p-10 text-btext md:block hidden"
+        >
+          ホーム ＞ 買取実績
+        </p>
+        <div
+          class="flex md:flex-row flex-col md:items-end items-start md:gap-16 gap-5 p-8 pb-0 md:px-20 md:pt-5"
+        >
+          <div class="flex flex-col items-center justify-start md:gap-7 gap-5">
+            <img src="src/assets/itop.svg" class="w-22" alt="" />
+            <h1
+              class="font-noto-serif md:text-[48px] text-[36px] whitespace-nowrap"
+            >
+              買取実績
+            </h1>
+          </div>
+          <p
+            class="font-noto-sans font-medium leading-loose tracking-wider md:text-[18px] text-[16px] text-btext"
+          >
+            一点一点丁寧に査定・買取させていただいた実績をご紹介いたします。<br />
+            お品物の背景にある想いまで、心を傾けた査定で買取します。
+          </p>
+        </div>
+        <h1
+          class="font-eb md:text-[96px] text-[64px] font-medium text-wsecondary whitespace-nowrap"
+        >
+          ACHIEVE<span class="md:text-[96px] sm:text-[64px] text-[30px]"
+            >MENTS</span
+          >
+        </h1>
+      </div>
+    </section>
+
+    <!-- products -->
+    <section class="bg-wsecondary px-6 md:py-40 py-24 md:px-30">
+      <div class="max-w-300 mx-auto w-full">
+        <div
+          class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8"
+        >
+          <!-- Left Side -->
+          <div class="flex flex-col gap-4">
+            <h3
+              class="text-[16px] font-noto-sans text-btext font-medium tracking-wide"
+            >
+              カテゴリ選択
+            </h3>
+
+            <div class="flex flex-wrap gap-3">
+              <!-- Active -->
+              <button
+                class="bg-bprimary text-wtext px-6 py-3 rounded-full text-[16px] font-medium"
+              >
+                すべて
+              </button>
+
+              <!-- Normal -->
+              <button
+                class="bg-wtext border border-border text-bprimary px-6 py-3 rounded-full text-[16px] font-medium hover:bg-bprimary hover:text-wtext transition"
+              >
+                金・プラチナ・銀
+              </button>
+
+              <button
+                class="bg-wtext border border-border text-bprimary px-6 py-3 rounded-full text-[16px] font-medium hover:bg-bprimary hover:text-wtext transition"
+              >
+                時計
+              </button>
+
+              <button
+                class="bg-wtext border border-border text-bprimary px-6 py-3 rounded-full text-[16px] font-medium hover:bg-bprimary hover:text-wtext transition"
+              >
+                宝飾品
+              </button>
+
+              <button
+                class="bg-wtext border border-border text-bprimary px-6 py-3 rounded-full text-[16px] font-medium hover:bg-bprimary hover:text-wtext transition"
+              >
+                ブランド品
+              </button>
+
+              <button
+                class="bg-wtext border border-border text-bprimary px-6 py-3 rounded-full text-[16px] font-medium hover:bg-bprimary hover:text-wtext transition"
+              >
+                その他
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Side -->
+          <div class="flex flex-col gap-3 min-w-[220px]">
+            <label class="text-[16px] text-[#2F2F2F] font-medium">
+              表示順の切り替え
+            </label>
+
+            <div class="relative">
+              <select
+                class="w-full appearance-none bg-wtext border border-border rounded-md py-3 pl-4 pr-10 text-[16px] text-[#4A4A4A] focus:outline-none"
+              >
+                <option>新着順</option>
+                <option>人気順</option>
+                <option>価格が高い順</option>
+                <option>価格が安い順</option>
+              </select>
+
+              <!-- Arrow -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4 absolute right-4 top-1/2 -translate-y-1/2 text-bprimary pointer-events-none"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 grid-rows-3 gap-7 mt-10">
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-end gap-3 justify-end py-10">
+          <!-- Active -->
+          <button
+            class="w-10 h-10 bg-bprimary text-white text-sm font-medium flex items-center justify-center"
+          >
+            1
+          </button>
+
+          <!-- Normal -->
+          <button
+            class="w-10 h-10 bg-wtext border border-border text-bprimary text-sm font-medium hover:bg-bprimary hover:text-white transition"
+          >
+            2
+          </button>
+
+          <button
+            class="w-10 h-10 bg-wtext border border-border text-bprimary text-sm font-medium hover:bg-bprimary hover:text-white transition"
+          >
+            3
+          </button>
+
+          <button
+            class="w-10 h-10 bg-wtext border border-border text-bprimary text-sm font-medium hover:bg-bprimary hover:text-white transition"
+          >
+            4
+          </button>
+
+          <button
+            class="w-10 h-10 bg-wtext border border-border text-bprimary text-sm font-medium hover:bg-bprimary hover:text-white transition"
+          >
+            5
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-dsecondary text-white relative px-8 lg:px-10 py-14 lg:py-20"
+    >
+      <div class="max-w-360 mx-auto">
+        <div class="grid lg:grid-cols-[1.4fr_1fr] gap-12">
+          <!-- Left -->
+          <div>
+            <!-- Logo -->
+            <div
+              class="flex md:flex-row flex-col justify-start items-center gap-10"
+            >
+              <img src="src/assets/folo.svg" alt="" class="h-12" />
+              <p class="text-[24px] font-semibold font-noto-serif">
+                <span class="text-bprimary">観る</span>ことに、<span
+                  class="text-bprimary"
+                  >真剣</span
+                >
+                です。
+              </p>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex md:flex-row flex-col items-center gap-4 mt-10">
+              <h2 class="text-[30px] font-light">
+                <span class="text-[18px]">📞</span> 0463-71-6678
+              </h2>
+
+              <p class="text-[16px] font-noto-sans">
+                <span class="text-lbtext">営業時間 </span> 10:00-18:00 ｜
+                <span class="text-lbtext">定休日</span> 水曜日
+              </p>
+            </div>
+
+            <!-- Address -->
+            <div class="mt-8 space-y-3 text-[15px] leading-8 text-[#E5E5E5]">
+              <p class="text-center md:text-left">
+                〒254-0043　 神奈川県平塚市紅谷町12-24 リーフ８
+                １階（湘南スターモール商店街内）
+              </p>
+
+              <p class="text-center md:text-left">
+                <span class="text-lbtext">古物商許可番号</span>
+
+                452680013674
+              </p>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div
+            class="md:grid grid-cols-3 gap-8 lg:border-l border-white/10 lg:pl-12 hidden"
+          >
+            <!-- About -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                ABOUT
+              </h3>
+
+              <ul class="space-y-4">
+                <li><a href="#">ご挨拶</a></li>
+
+                <li><a href="#">選ばれる理由</a></li>
+
+                <li><a href="#">店舗のご案内</a></li>
+
+                <li><a href="#">コラム</a></li>
+              </ul>
+            </div>
+
+            <!-- Service -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                SERVICE
+              </h3>
+
+              <ul class="space-y-4">
+                <li><a href="#">買取品目</a></li>
+
+                <li><a href="#">買取実績</a></li>
+
+                <li><a href="#">金相場</a></li>
+
+                <li><a href="#">よくあるご質問</a></li>
+              </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                CONTACT
+              </h3>
+
+              <ul class="space-y-4">
+                <li>
+                  <a href="#" class="flex items-center gap-2">
+                    LINEで相談する ↗
+                  </a>
+                </li>
+
+                <li><a href="#">お電話で相談する</a></li>
+
+                <li><a href="#">お問い合わせフォーム</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="mt-20 text-sm text-lbtext text-center md:text-left">
+          © 買取蔵の宮 All Rights Reserved.
+        </div>
+      </div>
+
+      <!-- Back to top -->
+      <a href="#top" class="absolute right-5 top-5 lg:right-10 lg:top-6">
+        <img src="src/assets/footer.svg" alt="" />
+      </a>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

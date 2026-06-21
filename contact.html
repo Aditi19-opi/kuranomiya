@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <title>contact</title>
+  </head>
+
+  <body class="overflow-x-hidden" id="top">
+    <header class="px-7 py-4">
+      <nav class="flex justify-between items-center">
+        <img src="src/assets/logo.svg" alt="" />
+        <div
+          class="text-[16px] hidden lg:flex justify-center gap-7 items-center font-noto-sans"
+        >
+          <a href="#">買取品目</a>
+          <a href="#">選ばれる理由</a>
+          <a href="#">金相場</a>
+          <a href="#">買取実績</a>
+          <a href="#">コラム</a>
+          <a href="#">アクセス</a>
+          <a href="#">📞 0463-71-6678</a>
+          <a href="#" class="bg-bprimary p-2 text-wtext flex items-center gap-4"
+            >LINEで相談する
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-4 h-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M14 3h7v7m0-7L10 14m11 7H3V3"
+              />
+            </svg>
+            ></a
+          >
+        </div>
+        <button id="menuBtn" class="block lg:hidden">
+          <img src="src/assets/btn.png" alt="" />
+        </button>
+      </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 bg-dsecondary text-wtext z-50 translate-x-full transition-transform duration-300 lg:hidden overflow-y-auto"
+    >
+      <!-- Close -->
+      <div class="flex justify-end p-6">
+        <button id="closeBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-8 h-8"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M6 6l12 12M18 6L6 18"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 items-baseline text-center pb-16 text-[16px] font-noto-sans font-medium"
+      >
+        <!-- Top Links -->
+        <div class="space-y-5 text-lg font-medium">
+          <a href="/" class="block">ホーム</a>
+          <a href="#" class="block">アクセス</a>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="mt-14">
+          <a href="/about.html" class="text-bprimary tracking-widest mb-10"
+            >ABOUT</a
+          >
+
+          <div class="space-y-5 text-lg text-wtext">
+            <a href="#" class="block">ご挨拶</a>
+            <a href="#" class="block">選ばれる理由</a>
+            <a href="#" class="block">店舗のご案内</a>
+            <a href="#" class="block">コラム</a>
+          </div>
+        </div>
+
+        <!-- SERVICE -->
+        <div class="mt-14">
+          <p class="text-bprimary tracking-widest mb-3">SERVICE</p>
+
+          <div class="space-y-5 text-lg">
+            <a href="#" class="block">買取品目</a>
+            <a href="#" class="block">買取実績</a>
+            <a href="#" class="block">金相場</a>
+            <a href="#" class="block">よくあるご質問</a>
+          </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="mt-14">
+          <a href="/contact.html" class="text-bprimary tracking-widest mb-7"
+            >CONTACT</a
+          >
+
+          <div class="space-y-5 text-lg">
+            <a href="#" class="flex items-center justify-center gap-2">
+              LINEで相談する
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 3h7v7m0-7L10 14m11 7H3V3"
+                />
+              </svg>
+            </a>
+
+            <a href="#" class="block">お電話で相談する</a>
+
+            <a href="#" class="block">お問い合わせフォーム</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- hero -->
+    <section class="relative z-10 max-h-[365px] h-full">
+      <img
+        src="src/assets/hero.png"
+        class="absolute top-0 right-0 -z-10 lg:block hidden"
+        alt=""
+      />
+      <img
+        src="src/assets/cutlogo.png"
+        class="absolute top-0 right-0 -z-10 lg:hidden block"
+        alt=""
+      />
+      <div>
+        <p
+          class="font-noto-sans font-medium text-[14px] p-10 text-btext md:block hidden"
+        >
+          ホーム ＞ 買取実績
+        </p>
+        <div
+          class="flex md:flex-row flex-col md:items-end items-start md:gap-16 gap-5 p-8 pb-0 md:px-20 md:pt-5"
+        >
+          <div class="flex flex-col items-center justify-start md:gap-7 gap-5">
+            <img src="src/assets/itop.svg" class="w-22" alt="" />
+            <h1
+              class="font-noto-serif md:text-[48px] text-[36px] whitespace-nowrap"
+            >
+              金相場
+            </h1>
+          </div>
+          <p
+            class="font-noto-sans font-medium leading-loose tracking-wider md:text-[18px] text-[16px] text-btext"
+          >
+            本日の金・プラチナ・銀の1gあたりの買取相場価格を掲載しております。<br />
+            毎日更新しておりますので、売却の際はご参考ください。
+          </p>
+        </div>
+        <h1
+          class="font-eb md:text-[96px] text-[64px] font-medium text-wsecondary"
+        >
+          CONTACT
+        </h1>
+      </div>
+    </section>
+
+    <!-- contact box -->
+    <section class="px-6 md:py-40 py-24 md:px-30 bg-wsecondary">
+      <div class="flex flex-col gap-5 justify-center items-center">
+        <h1
+          class="font-noto-serif md:text-[40px] text-[30px] font-semibold tracking-widest text-ink text-center"
+        >
+          <span class="text-[96px] text-bprimary">3</span>つの
+          <br class="md:hidden block" />お問い合わせ方法
+        </h1>
+      </div>
+      <div class="max-w-300 w-full mx-auto">
+        <div class="space-y-3">
+          <div
+            class="grid grid-cols-1 [18px] font-medium:grid-cols-2 lg:grid-cols-3 gap-8 mt-10"
+          >
+            <div class="flex flex-col justify-start bg-white">
+              <div class="flex justify-start items-baseline gap-4">
+                <img src="src/assets/icon.png" class="w-22 h-22" alt="" />
+                <h2 class="font-eb text-[20px] text-nsecondary">
+                  CONTACT <span class="text-[64px]">01</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-8 flex flex-col gap-4">
+                <h3
+                  class="md:text-[20px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  メールフォームでのお問い合わせ
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-btext font-medium leading-loose"
+                >
+                  下記のフォームより必須項目をご入力のうえ、お気軽にお問い合わせください。
+                </p>
+                <p class="text-[18px] text-bprimary font-medium">24時間受付</p>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start bg-white">
+              <div class="flex justify-start items-baseline gap-4">
+                <img src="src/assets/icon.png" class="w-22 h-22" alt="" />
+                <h2 class="font-eb text-[20px] text-nsecondary">
+                  CONTACT <span class="text-[64px]">02</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-8 flex flex-col gap-4">
+                <h3
+                  class="md:text-[20px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  メールフォームでのお問い合わせ
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-btext font-medium leading-loose"
+                >
+                  下記のフォームより必須項目をご入力のうえ、お気軽にお問い合わせください。
+                </p>
+                <p class="text-[18px] text-bprimary font-medium">24時間受付</p>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start bg-white">
+              <div class="flex justify-start items-baseline gap-4">
+                <img src="src/assets/icon.png" class="w-22 h-22" alt="" />
+                <h2 class="font-eb text-[20px] text-nsecondary">
+                  CONTACT <span class="text-[64px]">03</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-8 flex flex-col gap-4">
+                <h3
+                  class="md:text-[20px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  メールフォームでのお問い合わせ
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-btext font-medium leading-loose"
+                >
+                  下記のフォームより必須項目をご入力のうえ、お気軽にお問い合わせください。
+                </p>
+                <p class="text-[18px] text-bprimary font-medium">24時間受付</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- form -->
+    <section class="px-6 md:py-40 py-24 md:px-30 bg-wtext">
+      <div class="flex flex-col gap-5 justify-center items-center">
+        <img src="src/assets/itop.svg" class="md:w-auto w-25" alt="" />
+        <p class="font-eb text-[20px] font-medium text-bprimary">FORM</p>
+        <h1
+          class="font-noto-serif md:text-[48px] text-[38px] font-semibold tracking-widest text-center"
+        >
+          お問い合わせフォーム
+        </h1>
+        <p
+          class="font-noto-sans text-[18px] font-normal text-btext leading-loose tracking-widest text-center mt-3"
+        >
+          ご不明点等ございましたら、お気軽にお問い合わせください。<br />
+          ※
+          <span class="text-rtext">（必須）</span
+          >項目は必ずご入力ください。<br />
+          よくあるご質問も掲載しておりますので、ご不明点はお問い合わせ前にこちらもご確認ください。
+        </p>
+      </div>
+      <div class="max-w-300 mx-auto">
+        <!-- FAQ Button -->
+        <div class="flex justify-center mb-12">
+          <button
+            class="bg-nsecondary text-white px-8 py-3 text-[18px] font-medium hover:bg-ink transition mt-16"
+          >
+            よくあるご質問をみる →
+          </button>
+        </div>
+
+        <form class="space-y-10">
+          <!-- Name -->
+          <div>
+            <label class="block text-[18px] font-medium text-ink mb-5">
+              お名前 <span class="text-rtext">（必須）</span>
+            </label>
+
+            <input
+              type="text"
+              class="w-full h-14 bg-wsecondary px-4 outline-none border border-transparent focus:border-border"
+            />
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label class="block text-[18px] font-medium text-ink mb-5">
+              メールアドレス <span class="text-rtext">（必須）</span>
+            </label>
+
+            <input
+              type="email"
+              class="w-full h-14 bg-wsecondary px-4 outline-none border border-transparent focus:border-border"
+            />
+          </div>
+
+          <!-- Phone -->
+          <div>
+            <label class="block text-[18px] font-medium text-ink mb-5">
+              お電話番号 <span class="text-rtext">（必須）</span>
+            </label>
+
+            <input
+              type="tel"
+              class="w-full h-14 bg-wsecondary px-4 outline-none border border-transparent focus:border-border"
+            />
+          </div>
+
+          <!-- Select -->
+          <div>
+            <label class="block text-[18px] font-medium text-ink mb-5">
+              ご相談の品目
+              <span class="text-bprimary">（任意 / 複数選択可）</span>
+            </label>
+
+            <div class="relative">
+              <select
+                class="appearance-none w-full h-14 text-btext bg-wsecondary px-4 pr-12 outline-none border border-transparent focus:border-border"
+              >
+                <option>必要に応じて、品目を選択してください</option>
+                <option>金</option>
+                <option>プラチナ</option>
+                <option>ジュエリー</option>
+              </select>
+
+              <svg
+                class="absolute right-4 top-1/2 -translate-y-1/2 w-5 h-5 text-bprimary pointer-events-none"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label class="block text-[18px] font-medium text-ink mb-5">
+              お問い合わせ内容
+              <span class="text-rtext">（必須）</span>
+            </label>
+
+            <textarea
+              rows="5"
+              class="w-full bg-wsecondary p-4 outline-none border border-transparent resize-none focus:border-border"
+            ></textarea>
+          </div>
+
+          <!-- Privacy -->
+          <div>
+            <h3 class="text-[18px] font-medium mb-5 text-ink">
+              プライバシーポリシー
+            </h3>
+
+            <div
+              class="bg-wsecondary p-5 h-80 overflow-y-auto text-[18px] font-medium leading-8 text-btext"
+            >
+              <p>
+                買取蔵の宮（以下、「当店」といいます）は、本ウェブサイト上で提供するサービスにおける、
+                ユーザーの個人情報の取扱いについて、以下のとおりプライバシーポリシーを定めます。
+              </p>
+
+              <br />
+
+              <h4 class="font-semibold">第1条（個人情報）</h4>
+
+              <p>
+                当店は、個人情報保護に関する法令およびその他の規範を遵守します。
+                個人情報とは、個人の氏名・電話番号・住所など特定の個人を識別できる情報をいいます。
+              </p>
+
+              <br />
+
+              <p>
+                取得した情報は、お問い合わせ対応・サービス改善・ご案内のために利用いたします。
+              </p>
+
+              <br />
+
+              <p>
+                その他、必要に応じてプライバシーポリシーを変更することがあります。
+              </p>
+            </div>
+          </div>
+
+          <!-- Checkbox -->
+
+          <label class="flex items-center gap-3 cursor-pointer">
+            <input type="checkbox" class="w-5 h-5 accent-border" />
+
+            <span class="text-[18px] font-medium text-ink">
+              プライバシーポリシーに同意する
+            </span>
+          </label>
+
+          <!-- Submit -->
+
+          <div class="flex justify-center pt-5">
+            <button
+              type="submit"
+              class="bg-bprimary text-white px-12 py-4 hover:bg-bprimary transition"
+            >
+              送信する →
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer
+      class="bg-dsecondary text-white relative px-8 lg:px-10 py-14 lg:py-20"
+    >
+      <div class="max-w-360 mx-auto">
+        <div class="grid lg:grid-cols-[1.4fr_1fr] gap-12">
+          <!-- Left -->
+          <div>
+            <!-- Logo -->
+            <div
+              class="flex md:flex-row flex-col justify-start items-center gap-10"
+            >
+              <img src="src/assets/folo.svg" alt="" class="h-12" />
+              <p class="text-[24px] font-semibold font-noto-serif">
+                <span class="text-bprimary">観る</span>ことに、<span
+                  class="text-bprimary"
+                  >真剣</span
+                >
+                です。
+              </p>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex md:flex-row flex-col items-center gap-4 mt-10">
+              <h2 class="text-[30px] font-light">
+                <span class="text-[18px]">📞</span> 0463-71-6678
+              </h2>
+
+              <p class="text-[16px] font-noto-sans">
+                <span class="text-lbtext">営業時間 </span> 10:00-18:00 ｜
+                <span class="text-lbtext">定休日</span> 水曜日
+              </p>
+            </div>
+
+            <!-- Address -->
+            <div class="mt-8 space-y-3 text-[15px] leading-8 text-[#E5E5E5]">
+              <p class="text-center md:text-left">
+                〒254-0043　 神奈川県平塚市紅谷町12-24 リーフ８
+                １階（湘南スターモール商店街内）
+              </p>
+
+              <p class="text-center md:text-left">
+                <span class="text-lbtext">古物商許可番号</span>
+
+                452680013674
+              </p>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div
+            class="md:grid grid-cols-3 gap-8 lg:border-l border-white/10 lg:pl-12 hidden"
+          >
+            <!-- About -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                ABOUT
+              </h3>
+
+              <ul class="space-y-4">
+                <li><a href="#">ご挨拶</a></li>
+
+                <li><a href="#">選ばれる理由</a></li>
+
+                <li><a href="#">店舗のご案内</a></li>
+
+                <li><a href="#">コラム</a></li>
+              </ul>
+            </div>
+
+            <!-- Service -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                SERVICE
+              </h3>
+
+              <ul class="space-y-4">
+                <li><a href="#">買取品目</a></li>
+
+                <li><a href="#">買取実績</a></li>
+
+                <li><a href="#">金相場</a></li>
+
+                <li><a href="#">よくあるご質問</a></li>
+              </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                CONTACT
+              </h3>
+
+              <ul class="space-y-4">
+                <li>
+                  <a href="#" class="flex items-center gap-2">
+                    LINEで相談する ↗
+                  </a>
+                </li>
+
+                <li><a href="#">お電話で相談する</a></li>
+
+                <li><a href="#">お問い合わせフォーム</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="mt-20 text-sm text-lbtext text-center md:text-left">
+          © 買取蔵の宮 All Rights Reserved.
+        </div>
+      </div>
+
+      <!-- Back to top -->
+      <a href="#top" class="absolute right-5 top-5 lg:right-10 lg:top-6">
+        <img src="src/assets/footer.svg" alt="" />
+      </a>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

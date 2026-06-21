@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+     --font-noto-sans: "Noto Sans JP", sans-serif;
+     --font-noto-serif: "Noto Serif JP", serif;
+     --font-eb: "EB Garamond", serif;
+}
+
+@theme {
+  --color-bprimary: #B57A3F;
+  --color-nsecondary: #303E5F;
+  --color-wsecondary: #F1ECE0;
+  --color-dsecondary: #1D2B4B;
+  --color-btext: #615C56;
+  --color-wtext: #FFFCF5;
+  --color-lbtext: #B7C2DA;
+  --color-ink: #33312D;
+  --color-border: #DED7C7;
+  --color-rtext: #EC2B2B;
+}
+
+.newsSwiper {
+  padding-bottom: 45px;
+}
+
+.newsSwiper .swiper-pagination {
+  bottom: 0 !important;
+}
+
+.newsSwiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #D9D9D9;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+.newsSwiper .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 999px;
+  background: #B57A3F;
+}
+
+.watchSwiper {
+  padding-bottom: 45px;
+}
+
+.watchSwiper .swiper-pagination {
+  bottom: 0;
+}
+
+.watchSwiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #d9d9d9;
+  opacity: 1;
+}
+
+.watchSwiper .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 999px;
+  background: #b57a3f;
+}
+
+.storySwiper {
+  padding-bottom: 45px;
+}
+
+.storySwiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #d9d9d9;
+  opacity: 1;
+}
+
+.storySwiper .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 9999px;
+  background: #b57a3f;
+}
+
+/* Category Swiper */
+.categorySwiper {
+  padding-bottom: 50px;
+}
+
+.categorySwiper .swiper-slide {
+  height: auto;
+}
+
+.categorySwiper .swiper-pagination {
+  bottom: 0 !important;
+}
+
+.categorySwiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #d9d9d9;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+.categorySwiper .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 999px;
+  background: #b57a3f;
+}

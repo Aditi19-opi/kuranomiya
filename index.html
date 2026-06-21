@@ -1,0 +1,2208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <title>kuranomiya</title>
+  </head>
+
+  <body class="overflow-x-hidden" id="top">
+    <header class="px-7 py-4">
+      <nav class="flex justify-between items-center">
+        <img src="src/assets/logo.svg" alt="" />
+        <div
+          class="text-[16px] hidden lg:flex justify-center gap-7 items-center font-noto-sans"
+        >
+          <a href="#">買取品目</a>
+          <a href="#">選ばれる理由</a>
+          <a href="#">金相場</a>
+          <a href="#">買取実績</a>
+          <a href="#">コラム</a>
+          <a href="#">アクセス</a>
+          <a href="#">📞 0463-71-6678</a>
+          <a href="#" class="bg-bprimary p-2 text-white flex items-center gap-4"
+            >LINEで相談する
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-4 h-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M14 3h7v7m0-7L10 14m11 7H3V3"
+              />
+            </svg>
+          </a>
+        </div>
+        <button id="menuBtn" class="block lg:hidden">
+          <img src="src/assets/btn.png" alt="" />
+        </button>
+      </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 bg-dsecondary text-wtext z-50 translate-x-full transition-transform duration-300 lg:hidden overflow-y-auto"
+    >
+      <!-- Close -->
+      <div class="flex justify-end p-6">
+        <button id="closeBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-8 h-8"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M6 6l12 12M18 6L6 18"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 items-baseline text-center pb-16 text-[16px] font-noto-sans font-medium"
+      >
+        <!-- Top Links -->
+        <div class="space-y-5 text-lg font-medium">
+          <a href="/" class="block">ホーム</a>
+          <a href="#" class="block">アクセス</a>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="mt-14">
+          <a href="/about.html" class="text-bprimary tracking-widest mb-10"
+            >ABOUT</a
+          >
+
+          <div class="space-y-5 text-lg text-wtext">
+            <a href="#" class="block">ご挨拶</a>
+            <a href="#" class="block">選ばれる理由</a>
+            <a href="#" class="block">店舗のご案内</a>
+            <a href="#" class="block">コラム</a>
+          </div>
+        </div>
+
+        <!-- SERVICE -->
+        <div class="mt-14">
+          <p class="text-bprimary tracking-widest mb-3">SERVICE</p>
+
+          <div class="space-y-5 text-lg">
+            <a href="#" class="block">買取品目</a>
+            <a href="#" class="block">買取実績</a>
+            <a href="#" class="block">金相場</a>
+            <a href="#" class="block">よくあるご質問</a>
+          </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="mt-14">
+          <a href="/contact.html" class="text-bprimary tracking-widest mb-7"
+            >CONTACT</a
+          >
+
+          <div class="space-y-5 text-lg">
+            <a href="#" class="flex items-center justify-center gap-2">
+              LINEで相談する
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 3h7v7m0-7L10 14m11 7H3V3"
+                />
+              </svg>
+            </a>
+
+            <a href="#" class="block">お電話で相談する</a>
+
+            <a href="#" class="block">お問い合わせフォーム</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- hero -->
+    <section>
+      <div
+        class="md:bg-[url('/src/assets/img.png')] bg-[url('/src/assets/mobile-hero.svg')] h-screen bg-center bg-cover"
+      >
+        <div
+          class="flex flex-col justify-start items-start md:gap-8 gap-5 md:px-16 md:pt-32 pt-7 px-3"
+        >
+          <h1
+            class="md:text-[48px] text-[45px] font-semibold font-noto-serif md:text-[#D9D9D9] text-[#302f2f] tracking-widest md:-ml-8 -ml-6"
+          >
+            「観る」目と、<br />
+            「向き合う」心と。
+          </h1>
+          <p
+            class="md:text-[28px] text-[18px] font-semibold text-bprimary text-shadow-2xs font-noto-serif"
+          >
+            お品物の状態だけでなく、その背景にある想いまで
+          </p>
+          <p
+            class="md:text-[16px] text-[12px] font-medium leading-10 text-btext font-noto-sans"
+          >
+            業界的11年の査定員が必ず目の前で品物と向き合います<br />
+            価格ではない、心からの最善をお届けする買取店です
+          </p>
+          <div class="flex md:flex-row flex-col justify-start gap-4 text-white">
+            <button
+              class="font-noto-sans md:text-[18px] text-[14px] font-medium bg-bprimary px-7 py-3 tracking-widest"
+            >
+              LINEで査定相談する
+            </button>
+            <button
+              class="font-noto-sans md:text-[18px] text-[14px] font-medium bg-btext px-7 py-3 tracking-widest"
+            >
+              買取品目をみる
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- philosophy -->
+    <section class="px-0 md:py-32 py-20 relative">
+      <div class="flex flex-col gap-8 justify-center items-center px-5">
+        <h1
+          class="font-eb md:text-[128px] text-[77px] text-center text-[#F2ECDE] leading-24 whitespace-normal"
+        >
+          PHILOSO<br class="sm:hidden block" />PHY
+        </h1>
+        <p
+          class="md:text-[42px] text-[20px] leading-relaxed text-center font-noto-serif"
+        >
+          「蔵」と「宮」の二文字に、<br />
+          私たちのすべてが込められています。
+        </p>
+        <p
+          class="text-[18px] font-medium leading-10 text-center text-btext mb-10"
+        >
+          屋号「買取 蔵の宮（くらのみや）」は、<br />
+          お客様のお品物と心に向き合うための私たちの誓いそのものです。
+        </p>
+      </div>
+      <img
+        src="src/assets/ab.png"
+        class="absolute md:right-0 md:top-1/2 bottom-1/5 md:-translate-y-1/2 -z-10 md:block hidden"
+        alt=""
+      />
+      <div class="max-w-300 w-full mx-auto">
+        <div
+          class="md:bg-[url('/src/assets/k.png')] bg-nsecondary w-[82%] md:w-[65%] z-10 mr-auto"
+        >
+          <div
+            class="flex-col flex justify-start gap-5 md:p-8 p-4 border-t-4 border-bprimary relative"
+          >
+            <img
+              src="src/assets/ks.png"
+              class="absolute left-0 top-0 -z-10 md:hidden block"
+              alt=""
+            />
+            <img
+              src="src/assets/kd.png"
+              class="absolute right-0 top-0 -z-10 md:hidden block"
+              alt=""
+            />
+            <div class="flex md:flex-row flex-col justify-start md:gap-3 gap-2">
+              <img src="src/assets/s2.png" class="w-24" alt="" />
+              <div class="flex flex-col justify-start gap-3">
+                <p class="text-[36px] font-medium font-eb text-bprimary">
+                  KURA
+                </p>
+                <p
+                  class="md:text-[24px] text-[20px] font-medium font-noto-serif text-bprimary"
+                >
+                  安心を提供する場所
+                </p>
+              </div>
+            </div>
+            <p
+              class="md:text-[22px] text-[16px] font-medium leading-11 text-wtext"
+            >
+              プロが行う目の前での査定。<br />
+              裏に持ち込まない誤魔化しの効かない環境。<br /> お客様の大切な品物と「買取」に対するイメージを守ります。
+            </p>
+          </div>
+        </div>
+        <img
+          src="src/assets/c.png"
+          class="absolute bottom-1/6 left-0 -z-10 md:hidden block"
+          alt=""
+        />
+        <div
+          class="md:bg-[url('/src/assets/k.png')] bg-nsecondary w-[82%] md:w-[65%] ml-auto md:mt-16 mt-36 z-10"
+        >
+          <div
+            class="flex-col flex justify-start gap-5 md:p-8 p-4 border-t-4 border-bprimary relative z-10"
+          >
+            <img
+              src="src/assets/mt.png"
+              class="absolute top-0 left-0 -z-10 md:hidden block"
+              alt=""
+            />
+            <img
+              src="src/assets/kd.png"
+              class="absolute right-0 top-0 -z-10 md:hidden block"
+              alt=""
+            />
+
+            <div class="flex md:flex-row flex-col justify-start gap-3">
+              <img src="src/assets/s1.png" class="w-24" alt="" />
+              <div class="flex flex-col justify-start md:gap-3 gap-2">
+                <p class="text-[36px] font-medium font-eb text-bprimary">
+                  KURA
+                </p>
+                <p
+                  class="md:text-[24px] text-[20px] font-medium font-noto-serif text-bprimary"
+                >
+                  安心を提供する場所
+                </p>
+              </div>
+            </div>
+            <p
+              class="md:text-[22px] text-[16px] font-medium leading-11 text-wtext"
+            >
+              プロが行う目の前での査定。<br />
+              裏に持ち込まない誤魔化しの効かない環境。<br /> お客様の大切な品物と「買取」に対するイメージを守ります。
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="src/assets/d.png"
+        class="absolute left-0 bottom-0 -z-10"
+        alt=""
+      />
+    </section>
+
+    <!-- reason -->
+    <section class="px-6 md:py-40 py-24 md:px-30 bg-wsecondary">
+      <div class="flex flex-col gap-2 justify-center items-center px-5">
+        <h1
+          class="font-eb md:text-[128px] text-[77px] text-center text-white leading-24 whitespace-normal"
+        >
+          REASONS
+        </h1>
+        <p
+          class="md:text-[42px] text-[20px] leading-relaxed text-center font-noto-serif"
+        >
+          買取 蔵の宮が選ばれる<span class="text-bprimary text-[80px] font-eb"
+            >5</span
+          >つの理由
+        </p>
+        <p
+          class="text-[18px] font-medium leading-10 text-center text-btext mb-10"
+        >
+          お客様1人ひとりに誠実に向き合うために。<br />
+          「買取 蔵の宮」には、大切にしている5つの約束があります。
+        </p>
+      </div>
+      <div class="max-w-300 w-full mx-auto">
+        <div class="space-y-3">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
+            <div class="flex flex-col justify-start gap-3 bg-white">
+              <div class="flex justify-start items-baseline gap-3">
+                <img src="src/assets/icon.png" class="w-24 h-24" alt="" />
+                <h2 class="font-eb text-[20px] text-bprimary">
+                  Reasons <span class="text-[80px]">01</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-6 flex flex-col gap-3">
+                <h3
+                  class="md:text-[24px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  業界歴11年以上の査定員が、必ず目の前で査定します
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-ink font-medium leading-loose"
+                >
+                  持ち込まれたお品物を一旦お預かりし、本部で査定する…。<br />
+                  業界の慣行として広く使われている査定方法ですが、当店では行いません。<br />
+                  11年の知識をもつ店主自身が、すべてのお品物をお客様の目の前で査定します。
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start gap-3 bg-white">
+              <div class="flex justify-start items-baseline gap-3">
+                <img src="src/assets/icon.png" class="w-24 h-24" alt="" />
+                <h2 class="font-eb text-[20px] text-bprimary">
+                  Reasons <span class="text-[80px]">01</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-6 flex flex-col gap-3">
+                <h3
+                  class="md:text-[24px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  業界歴11年以上の査定員が、必ず目の前で査定します
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-ink font-medium leading-loose"
+                >
+                  持ち込まれたお品物を一旦お預かりし、本部で査定する…。<br />
+                  業界の慣行として広く使われている査定方法ですが、当店では行いません。<br />
+                  11年の知識をもつ店主自身が、すべてのお品物をお客様の目の前で査定します。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+            <div class="flex flex-col justify-start gap-3 bg-white">
+              <div class="flex justify-start items-baseline gap-3">
+                <img src="src/assets/icon.png" class="w-24 h-24" alt="" />
+                <h2 class="font-eb text-[20px] text-bprimary">
+                  Reasons <span class="text-[80px]">01</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-6 flex flex-col gap-3">
+                <h3
+                  class="md:text-[24px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  口コミはリアルな声だけ
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-ink font-medium leading-loose"
+                >
+                  業界にはびこる「購入した口コミ」は一切掲載しておりません。実際にご来店いただいたお客様のお言葉のみです。
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start gap-3 bg-white">
+              <div class="flex justify-start items-baseline gap-3">
+                <img src="src/assets/icon.png" class="w-24 h-24" alt="" />
+                <h2 class="font-eb text-[20px] text-bprimary">
+                  Reasons <span class="text-[80px]">01</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-6 flex flex-col gap-3">
+                <h3
+                  class="md:text-[24px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  「売らない」選択もご提案
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-ink font-medium leading-loose"
+                >
+                  ご家族の思い出や思い入れあるお品。
+                  手元に残された方が良い場合は、率直にそうお伝えします。
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start gap-3 bg-white">
+              <div class="flex justify-start items-baseline gap-3">
+                <img src="src/assets/icon.png" class="w-24 h-24" alt="" />
+                <h2 class="font-eb text-[20px] text-bprimary">
+                  Reasons <span class="text-[80px]">01</span>
+                </h2>
+              </div>
+              <div class="px-6 pb-6 flex flex-col gap-3">
+                <h3
+                  class="md:text-[24px] text-[18px] font-noto-serif text-ink font-semibold"
+                >
+                  就活ガイド資格1級取得
+                </h3>
+                <p
+                  class="md:text-[16px] text-[14px] font-noto-sans text-ink font-medium leading-loose"
+                >
+                  税理士、行政書士からも相続品の査定依頼を受ける蔵の宮の店主。安心を第一に培った信頼と実績の土台があります。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- story -->
+    <section class="px-6 md:py-40 py-24 md:px-30 bg-nsecondary">
+      <div class="flex flex-col justify-start gap-10 max-w-300 mx-auto w-full">
+        <h1
+          class="md:text-[128px] text-[80px] font-eb font-normal text-bprimary tracking-widest leading-16"
+        >
+          STORY <br class="md:hidden block" /><span
+            class="md:text-[67px] text-[40px]"
+            >OF ONE DAY</span
+          >
+        </h1>
+        <h2
+          class="font-noto-sans font-medium text-[40px] text-white tracking-wider"
+        >
+          お客様との思い出。
+        </h2>
+        <p
+          class="font-noto-sans font-medium text-[18px] text-white tracking-wider"
+        >
+          「観る」という姿勢がお客様との間に生まれた、ある日の物語。お客様のお言葉とともにお届けします。
+        </p>
+        <div class="md:hidden mt-10">
+          <div class="swiper storySwiper">
+            <div class="swiper-wrapper">
+              <!-- Slide 1 -->
+              <div class="swiper-slide">
+                <div class="bg-dsecondary flex flex-col">
+                  <img src="src/assets/e1.png" alt="" class="w-full" />
+
+                  <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+                    >
+                      「売らないで」と、<br />
+                      申し上げた日
+                    </h4>
+
+                    <p
+                      class="text-lbtext text-[16px] leading-loose tracking-widest"
+                    >
+                      ご遺品を持ち込まれたお客様。<br />
+                      すべて現金化するおつもりでしたが、「それだけは手元にお残しになっては」とお伝えしました。
+                    </p>
+
+                    <hr class="border-nsecondary" />
+
+                    <p
+                      class="text-[18px] border-l-4 border-bprimary pl-2 text-bprimary"
+                    >
+                      お客様より
+                    </p>
+
+                    <p
+                      class="text-lbtext text-[16px] leading-loose tracking-widest"
+                    >
+                      あの時、「売らないで」と言ってくれてありがとう。母が一緒に…
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="swiper-slide">
+                <div class="bg-dsecondary flex flex-col">
+                  <img src="src/assets/e2.png" alt="" class="w-full" />
+
+                  <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+                    >
+                      「売らないで」と、<br />
+                      申し上げた日
+                    </h4>
+
+                    <p
+                      class="text-lbtext text-[16px] leading-loose tracking-widest"
+                    >
+                      ご遺品を持ち込まれたお客様。<br />
+                      すべて現金化するおつもりでしたが、「それだけは手元にお残しになっては」とお伝えしました。
+                    </p>
+
+                    <hr class="border-nsecondary" />
+
+                    <p
+                      class="text-[18px] border-l-4 border-bprimary pl-2 text-bprimary"
+                    >
+                      お客様より
+                    </p>
+
+                    <p
+                      class="text-lbtext text-[16px] leading-loose tracking-widest"
+                    >
+                      あの時、「売らないで」と言ってくれてありがとう。母が一緒に…
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="swiper-slide">
+                <div class="bg-dsecondary flex flex-col">
+                  <img src="src/assets/e3.png" alt="" class="w-full" />
+
+                  <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+                    >
+                      「売らないで」と、<br />
+                      申し上げた日
+                    </h4>
+
+                    <p
+                      class="text-lbtext text-[16px] leading-loose tracking-widest"
+                    >
+                      ご遺品を持ち込まれたお客様。<br />
+                      すべて現金化するおつもりでしたが、「それだけは手元にお残しになっては」とお伝えしました。
+                    </p>
+
+                    <hr class="border-nsecondary" />
+
+                    <p
+                      class="text-[18px] border-l-4 border-bprimary pl-2 text-bprimary"
+                    >
+                      お客様より
+                    </p>
+
+                    <p
+                      class="text-lbtext text-[16px] leading-loose tracking-widest"
+                    >
+                      あの時、「売らないで」と言ってくれてありがとう。母が一緒に…
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="hidden md:grid grid-cols-3 gap-5">
+          <!-- Paste your existing 3 cards here -->
+          <div class="bg-dsecondary flex flex-col">
+            <img src="src/assets/e1.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                「売らないで」と、<br />
+                申し上げた日
+              </h4>
+
+              <p class="text-lbtext text-[16px] leading-loose tracking-widest">
+                ご遺品を持ち込まれたお客様。<br />
+                すべて現金化するおつもりでしたが、「それだけは手元にお残しになっては」とお伝えしました。
+              </p>
+
+              <hr class="border-nsecondary" />
+
+              <p
+                class="text-[18px] border-l-4 border-bprimary pl-2 text-bprimary"
+              >
+                お客様より
+              </p>
+
+              <p class="text-lbtext text-[16px] leading-loose tracking-widest">
+                あの時、「売らないで」と言ってくれてありがとう。母が一緒に…
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-dsecondary flex flex-col">
+            <img src="src/assets/e2.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                「売らないで」と、<br />
+                申し上げた日
+              </h4>
+
+              <p class="text-lbtext text-[16px] leading-loose tracking-widest">
+                ご遺品を持ち込まれたお客様。<br />
+                すべて現金化するおつもりでしたが、「それだけは手元にお残しになっては」とお伝えしました。
+              </p>
+
+              <hr class="border-nsecondary" />
+
+              <p
+                class="text-[18px] border-l-4 border-bprimary pl-2 text-bprimary"
+              >
+                お客様より
+              </p>
+
+              <p class="text-lbtext text-[16px] leading-loose tracking-widest">
+                あの時、「売らないで」と言ってくれてありがとう。母が一緒に…
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-dsecondary flex flex-col">
+            <img src="src/assets/e3.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                「売らないで」と、<br />
+                申し上げた日
+              </h4>
+
+              <p class="text-lbtext text-[16px] leading-loose tracking-widest">
+                ご遺品を持ち込まれたお客様。<br />
+                すべて現金化するおつもりでしたが、「それだけは手元にお残しになっては」とお伝えしました。
+              </p>
+
+              <hr class="border-nsecondary" />
+
+              <p
+                class="text-[18px] border-l-4 border-bprimary pl-2 text-bprimary"
+              >
+                お客様より
+              </p>
+
+              <p class="text-lbtext text-[16px] leading-loose tracking-widest">
+                あの時、「売らないで」と言ってくれてありがとう。母が一緒に…
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- items -->
+    <section class="px-6 md:py-40 py-24 md:px-30">
+      <div class="flex flex-col gap-5 justify-center items-center">
+        <img src="src/assets/itop.svg" alt="" />
+        <p class="font-eb text-[20px] font-medium text-bprimary">ITEMS</p>
+        <h1 class="font-noto-serif text-[48px] font-semibold tracking-widest">
+          買取品目
+        </h1>
+      </div>
+
+      <!-- mobile -->
+      <div class="lg:hidden block">
+        <div class="swiper categorySwiper my-12">
+          <div class="swiper-wrapper">
+            <!-- Card 1 -->
+            <div class="swiper-slide">
+              <div class="overflow-hidden">
+                <div class="flex justify-center pt-4">
+                  <img
+                    src="src/assets/i.png"
+                    class="lg:w-[85%] w-auto object-contain"
+                    alt="金地金"
+                  />
+                </div>
+
+                <div class="pb-7">
+                  <div class="flex justify-between items-start mb-4">
+                    <div class="flex flex-col gap-2">
+                      <p
+                        class="text-[16px] font-semibold font-eb tracking-[2.4px] text-[#A8864A]"
+                      >
+                        PRECIOUS METAL
+                      </p>
+
+                      <h2
+                        class="font-noto-serif font-bold text-[24px] tracking-wide text-[#1E1A16]"
+                      >
+                        金・プラチナ・銀
+                      </h2>
+                    </div>
+
+                    <a
+                      href="#"
+                      class="w-12 h-12 bg-bprimary flex items-center justify-center rounded-sm text-white"
+                    >
+                      →
+                    </a>
+                  </div>
+
+                  <p class="text-[12.5px] leading-7 text-btext">
+                    純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="swiper-slide">
+              <div class="overflow-hidden">
+                <div class="flex justify-center pt-4">
+                  <img
+                    src="src/assets/i.png"
+                    class="lg:w-[85%] w-auto object-contain"
+                    alt=""
+                  />
+                </div>
+
+                <div class="px-5 pb-7">
+                  <div class="flex justify-between items-start mb-4">
+                    <div class="flex flex-col gap-2">
+                      <p
+                        class="text-[16px] font-semibold font-eb tracking-[2.4px] text-bprimary"
+                      >
+                        WATCH
+                      </p>
+
+                      <h2 class="font-noto-serif font-bold text-[24px]">
+                        時計
+                      </h2>
+                    </div>
+
+                    <a
+                      href="#"
+                      class="w-12 h-12 bg-bprimary flex items-center justify-center rounded-sm text-white"
+                    >
+                      →
+                    </a>
+                  </div>
+
+                  <p class="text-[12.5px] leading-7 text-btext">
+                    純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="swiper-slide">
+              <div class="overflow-hidden">
+                <div class="flex justify-center pt-4">
+                  <img
+                    src="src/assets/i.png"
+                    class="lg:w-[85%] w-auto object-contain"
+                    alt=""
+                  />
+                </div>
+
+                <div class="px-5 pb-7">
+                  <div class="flex justify-between items-start mb-4">
+                    <div class="flex flex-col gap-2">
+                      <p
+                        class="text-[16px] font-semibold font-eb tracking-[2.4px] text-bprimary"
+                      >
+                        JEWELRY
+                      </p>
+
+                      <h2 class="font-noto-serif font-bold text-[24px]">
+                        宝飾品
+                      </h2>
+                    </div>
+
+                    <a
+                      href="#"
+                      class="w-12 h-12 bg-bprimary flex items-center justify-center rounded-sm text-white"
+                    >
+                      →
+                    </a>
+                  </div>
+
+                  <p class="text-[12.5px] leading-7 text-btext">
+                    純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="swiper-slide">
+              <div class="overflow-hidden">
+                <div class="flex justify-center pt-4">
+                  <img
+                    src="src/assets/i.png"
+                    class="lg:w-[85%] w-auto object-contain"
+                    alt=""
+                  />
+                </div>
+
+                <div class="px-5 pb-7">
+                  <div class="flex justify-between items-start mb-4">
+                    <div class="flex flex-col gap-2">
+                      <p
+                        class="text-[16px] font-semibold font-eb tracking-[2.4px] text-bprimary"
+                      >
+                        BRAND
+                      </p>
+
+                      <h2 class="font-noto-serif font-bold text-[24px]">
+                        ブランド品
+                      </h2>
+                    </div>
+
+                    <a
+                      href="#"
+                      class="w-12 h-12 bg-bprimary flex items-center justify-center rounded-sm text-white"
+                    >
+                      →
+                    </a>
+                  </div>
+
+                  <p class="text-[12.5px] leading-7 text-btext">
+                    純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-pagination mt-8"></div>
+        </div>
+      </div>
+
+      <!-- desktop -->
+      <div
+        class="hidden lg:grid grid-cols-4 gap-5 max-w-300 mx-auto w-full my-12"
+      >
+        <!-- Card 1 -->
+        <div class="overflow-hidden">
+          <div class="flex justify-center pt-4">
+            <img
+              src="src/assets/i.png"
+              class="lg:w-[85%] w-auto object-contain"
+              alt="金地金"
+            />
+          </div>
+
+          <div class="pb-7">
+            <div class="flex justify-between items-start mb-4">
+              <div class="flex flex-col gap-2">
+                <p
+                  class="text-[16px] font-semibold font-eb tracking-[2.4px] text-[#A8864A]"
+                >
+                  PRECIOUS METAL
+                </p>
+
+                <h2
+                  class="font-noto-serif font-bold text-[24px] tracking-wide text-[#1E1A16] whitespace-nowrap"
+                >
+                  金・プラチナ・銀
+                </h2>
+              </div>
+
+              <a
+                href="#"
+                class="w-12 h-12 bg-bprimary hover:bg-[#A07830] duration-300 flex items-center justify-center rounded-sm text-white text-lg"
+              >
+                →
+              </a>
+            </div>
+
+            <p class="text-[12.5px] leading-7 text-btext">
+              純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="overflow-hidden">
+          <div class="flex justify-center pt-4">
+            <img
+              src="src/assets/i.png"
+              class="lg:w-[85%] w-auto object-contain"
+              alt="時計"
+            />
+          </div>
+
+          <div class="px-5 pb-7">
+            <div class="flex justify-between items-start mb-4">
+              <div class="flex flex-col gap-2">
+                <p
+                  class="text-[16px] font-semibold font-eb tracking-[2.4px] text-bprimary"
+                >
+                  WATCH
+                </p>
+
+                <h2
+                  class="font-noto-serif font-bold text-[24px] tracking-wide text-ink whitespace-nowrap"
+                >
+                  時計
+                </h2>
+              </div>
+
+              <a
+                href="#"
+                class="w-12 h-12 bg-bprimary hover:bg-[#A07830] duration-300 flex items-center justify-center rounded-sm text-white text-lg"
+              >
+                →
+              </a>
+            </div>
+
+            <p class="text-[12.5px] leading-7 text-btext">
+              純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="overflow-hidden">
+          <div class="flex justify-center pt-4">
+            <img
+              src="src/assets/i.png"
+              class="lg:w-[85%] w-auto object-contain"
+              alt="宝飾品"
+            />
+          </div>
+
+          <div class="px-5 pb-7">
+            <div class="flex justify-between items-start mb-4">
+              <div class="flex flex-col gap-2">
+                <p
+                  class="text-[16px] font-semibold font-eb tracking-[2.4px] text-bprimary"
+                >
+                  JEWELRY
+                </p>
+
+                <h2
+                  class="font-noto-serif font-bold text-[24px] tracking-wide text-ink whitespace-nowrap"
+                >
+                  宝飾品
+                </h2>
+              </div>
+
+              <a
+                href="#"
+                class="w-12 h-12 bg-bprimary hover:bg-[#A07830] duration-300 flex items-center justify-center rounded-sm text-white text-lg"
+              >
+                →
+              </a>
+            </div>
+
+            <p class="text-[12.5px] leading-7 text-btext">
+              純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="overflow-hidden">
+          <div class="flex justify-center pt-4">
+            <img
+              src="src/assets/i.png"
+              class="lg:w-[85%] w-auto object-contain"
+              alt="ブランド品"
+            />
+          </div>
+
+          <div class="px-5 pb-7">
+            <div class="flex justify-between items-start mb-4">
+              <div class="flex flex-col gap-2">
+                <p
+                  class="text-[16px] font-semibold font-eb tracking-[2.4px] text-bprimary"
+                >
+                  BRAND
+                </p>
+
+                <h2
+                  class="font-noto-serif font-bold text-[24px] tracking-wide text-ink whitespace-nowrap"
+                >
+                  ブランド品
+                </h2>
+              </div>
+
+              <a
+                href="#"
+                class="w-12 h-12 bg-bprimary hover:bg-[#A07830] duration-300 flex items-center justify-center rounded-sm text-white text-lg"
+              >
+                →
+              </a>
+            </div>
+
+            <p class="text-[12.5px] leading-7 text-btext">
+              純度・重量を正確に計測。日々の地金相場と連動した価格で買い取ります。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- tagss -->
+      <div class="max-w-300 mx-auto">
+        <!-- Box -->
+        <div class="bg-wsecondary px-6 md:px-6 lg:px-16 py-12">
+          <!-- Heading -->
+          <h2
+            class="text-center text-[#333333] text-[22px] md:text-[30px] font-noto-serif"
+          >
+            その他、幅広い品目に対応しております
+          </h2>
+
+          <!-- Divider -->
+          <div class="w-12 h-[2px] bg-bprimary mx-auto mt-6 mb-10"></div>
+
+          <!-- Tags -->
+          <div class="flex flex-wrap justify-center md:gap-4 gap-2">
+            <span
+              class="px-5 py-3 bg-white border border-border text-[15px] text-[#333]"
+            >
+              カメラ
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              古銭
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              ホビー
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              お酒
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              ライター
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              メッキアクセサリー
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              切手
+            </span>
+          </div>
+
+          <div class="flex flex-wrap justify-center md:gap-4 gap-2 mt-4">
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              テレカ
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              金券
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              骨董品
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              スマートフォン
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              香水・コスメ
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              楽器
+            </span>
+
+            <span class="px-5 py-3 bg-white border border-border text-[15px]">
+              ブランド食器
+            </span>
+          </div>
+        </div>
+
+        <!-- Button -->
+        <div class="flex justify-center mt-10">
+          <button
+            class="bg-bprimary text-white px-8 md:px-12 py-4 flex items-center gap-4 hover:bg-[#9d6b36] transition"
+          >
+            <span class="text-[16px] md:text-[18px]"> すべての品目をみる </span>
+
+            <span class="text-xl"> → </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- achievement -->
+    <section class="px-6 md:py-40 py-24 md:px-30 bg-wsecondary">
+      <div class="flex flex-col gap-5 justify-center items-center">
+        <img src="src/assets/itop.svg" class="md:w-auto w-25" alt="" />
+        <p class="font-eb text-[20px] font-medium text-bprimary">
+          ACHIEVEMENTS
+        </p>
+        <h1
+          class="font-noto-serif md:text-[48px] text-[38px] font-semibold tracking-widest"
+        >
+          買取品目
+        </h1>
+      </div>
+      <div class="max-w-300 mx-auto w-full my-10">
+        <!-- ================= MOBILE SWIPER ================= -->
+        <div class="lg:hidden">
+          <div class="swiper watchSwiper">
+            <div class="swiper-wrapper">
+              <!-- Card 1 -->
+              <div class="swiper-slide">
+                <div class="bg-white flex flex-col">
+                  <img src="src/assets/ac.png" alt="" class="w-full" />
+
+                  <div class="px-5 py-6 text-ink flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+                    >
+                      ロレックス デイトジャスト 16233
+                    </h4>
+
+                    <p class="text-[16px] font-medium tracking-widest">
+                      買取価格
+                      <span class="text-[32px] font-eb">550,000</span>円
+                    </p>
+
+                    <hr class="border-border" />
+
+                    <p class="text-[18px]">
+                      長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                      機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+                    </p>
+
+                    <p class="text-bprimary text-[16px] tracking-widest">
+                      2026.04
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="swiper-slide">
+                <div class="bg-white flex flex-col">
+                  <img src="src/assets/ac.png" alt="" class="w-full" />
+
+                  <div class="px-5 py-6 text-ink flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+                    >
+                      ロレックス デイトジャスト 16233
+                    </h4>
+
+                    <p class="text-[16px] font-medium tracking-widest">
+                      買取価格
+                      <span class="text-[32px] font-eb">550,000</span>円
+                    </p>
+
+                    <hr class="border-border" />
+
+                    <p class="text-[18px]">
+                      長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                      機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+                    </p>
+
+                    <p class="text-bprimary text-[16px] tracking-widest">
+                      2026.04
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="swiper-slide">
+                <div class="bg-white flex flex-col">
+                  <img src="src/assets/ac.png" alt="" class="w-full" />
+
+                  <div class="px-5 py-6 text-ink flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+                    >
+                      ロレックス デイトジャスト 16233
+                    </h4>
+
+                    <p class="text-[16px] font-medium tracking-widest">
+                      買取価格
+                      <span class="text-[32px] font-eb">550,000</span>円
+                    </p>
+
+                    <hr class="border-border" />
+
+                    <p class="text-[18px]">
+                      長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                      機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+                    </p>
+
+                    <p class="text-bprimary text-[16px] tracking-widest">
+                      2026.04
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-pagination mt-6"></div>
+          </div>
+        </div>
+
+        <!-- ================= DESKTOP GRID ================= -->
+        <div class="hidden lg:grid grid-cols-3 gap-5">
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+
+          <div class="bg-white flex flex-col">
+            <img src="src/assets/ac.png" alt="" class="w-full" />
+
+            <div class="px-5 py-6 text-ink flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed"
+              >
+                ロレックス デイトジャスト 16233
+              </h4>
+
+              <p class="text-[16px] font-medium tracking-widest">
+                買取価格
+                <span class="text-[32px] font-eb">550,000</span>円
+              </p>
+
+              <hr class="border-border" />
+
+              <p class="text-[18px]">
+                長くお使いになった一本。傷の中にも丁寧に時を刻まれた品の良さがありました。<br />
+                機械の調子と相場を踏まえ、お客様にご納得いただける査定額をお伝えしました。
+              </p>
+
+              <p class="text-bprimary text-[16px] tracking-widest">2026.04</p>
+            </div>
+          </div>
+        </div>
+        <!-- Button -->
+        <div class="flex justify-center mt-12">
+          <button
+            class="bg-bprimary rounded-sm text-white px-8 md:px-12 py-4 flex items-center gap-4 hover:bg-[#9d6b36] transition"
+          >
+            <span class="text-[16px] md:text-[18px]"> すべての品目をみる </span>
+
+            <span class="text-xl">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- market -->
+    <section class="px-6 md:py-40 py-24 md:px-30">
+      <div class="flex flex-col gap-5 justify-center items-center">
+        <img src="src/assets/itop.svg" alt="" />
+        <p class="font-eb text-[20px] font-medium text-bprimary">MARKET RATE</p>
+        <h1
+          class="font-noto-serif md:text-[48px] text-[36px] font-semibold tracking-widest"
+        >
+          今日の金相場
+        </h1>
+        <p
+          class="bg-wsecondary py-4 px-8 font-noto-sans text-[16px] font-medium text-btext"
+        >
+          <span class="text-bprimary tracking-wide"> 最終更新</span
+          >　2026年6月3日　9:00 AM　｜
+          <span class="text-bprimary">情報元</span>　業界標準価格
+        </p>
+      </div>
+      <div class="max-w-300 mx-auto w-full mt-20">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <div
+            class="border-t-4 border-bprimary p-7 flex flex-col justify-start gap-4 bg-wsecondary"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex flex-col gap-2">
+                <h1 class="text-bprimary font-eb font-medium">GOLD</h1>
+                <p class="font-noto-serif text-[32px] font-semibold">金</p>
+              </div>
+              <img src="src/assets/gold.png" alt="" />
+            </div>
+            <p class="font-eb text-[32px] font-medium">
+              13,486 <span class="text-[18px]">円</span>
+              <span class="text-[18px] font-noto-sans text-bprimary"
+                >（前日比 +84円）</span
+              >
+            </p>
+            <p class="text-[14px] font-noto-sans font-medium">
+              1gあたり買取価格
+            </p>
+          </div>
+          <div
+            class="border-t-4 border-bprimary p-7 flex flex-col justify-start gap-4 bg-wsecondary"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex flex-col gap-2">
+                <h1 class="text-bprimary font-eb font-medium">GOLD</h1>
+                <p class="font-noto-serif text-[32px] font-semibold">金</p>
+              </div>
+              <img src="src/assets/gold.png" alt="" />
+            </div>
+            <p class="font-eb text-[32px] font-medium">
+              13,486 <span class="text-[18px]">円</span>
+              <span class="text-[18px] font-noto-sans text-bprimary"
+                >（前日比 +84円）</span
+              >
+            </p>
+            <p class="text-[14px] font-noto-sans font-medium">
+              1gあたり買取価格
+            </p>
+          </div>
+          <div
+            class="border-t-4 border-bprimary p-7 flex flex-col justify-start gap-4 bg-wsecondary"
+          >
+            <div class="flex justify-between items-center">
+              <div class="flex flex-col gap-2">
+                <h1 class="text-bprimary font-eb font-medium">GOLD</h1>
+                <p class="font-noto-serif text-[32px] font-semibold">金</p>
+              </div>
+              <img src="src/assets/gold.png" alt="" />
+            </div>
+            <p class="font-eb text-[32px] font-medium">
+              13,486 <span class="text-[18px]">円</span>
+              <span class="text-[18px] font-noto-sans text-bprimary"
+                >（前日比 +84円）</span
+              >
+            </p>
+            <p class="text-[14px] font-noto-sans font-medium">
+              1gあたり買取価格
+            </p>
+          </div>
+        </div>
+        <p
+          class="text-center text-btext tracking-widest text-[16px] font-noto-sans font-medium my-10"
+        >
+          ※
+          表示価格は店頭買取の参考価格です。純度・状態により実際の査定額は変動します。
+        </p>
+        <div class="flex justify-center mt-10">
+          <button
+            class="bg-bprimary text-white px-8 md:px-12 py-4 flex items-center gap-4 hover:bg-[#9d6b36] transition"
+          >
+            <span class="text-[16px] md:text-[18px]"> すべての品目をみる </span>
+
+            <span class="text-xl"> → </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- column -->
+    <section class="px-6 md:py-40 py-24 md:px-30 bg-nsecondary relative z-10">
+      <img
+        src="src/assets/coside.png"
+        class="absolute top-0 left-0 lg:w-auto w-1/2 -z-10"
+        alt=""
+      />
+      <img
+        src="src/assets/cobig.png"
+        class="absolute top-0 right-0 lg:w-auto w-1/2 -z-10"
+        alt=""
+      />
+      <div class="flex flex-col gap-5 justify-center items-center">
+        <img src="src/assets/itop.svg" alt="" />
+        <p class="font-eb text-[20px] font-medium text-bprimary">COLUMN</p>
+        <h1
+          class="font-noto-serif md:text-[48px] text-[36px] font-semibold tracking-widest text-white"
+        >
+          コラム
+        </h1>
+      </div>
+      <div class="max-w-300 mx-auto w-full">
+        <!-- Mobile Swiper -->
+        <div class="lg:hidden block">
+          <div class="swiper newsSwiper mt-20">
+            <div class="swiper-wrapper">
+              <!-- Slide 1 -->
+              <div class="swiper-slide">
+                <div class="bg-dsecondary flex flex-col">
+                  <img src="src/assets/e1.png" alt="" class="w-full" />
+                  <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed tracking-widest"
+                    >
+                      「観る」という言葉に込めた、<br />
+                      私たちの姿勢について
+                    </h4>
+
+                    <p
+                      class="text-bprimary text-[16px] font-noto-sans tracking-widest leading-loose"
+                    >
+                      2026.04
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="swiper-slide">
+                <div class="bg-dsecondary flex flex-col">
+                  <img src="src/assets/e1.png" alt="" class="w-full" />
+                  <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed tracking-widest"
+                    >
+                      「観る」という言葉に込めた、<br />
+                      私たちの姿勢について
+                    </h4>
+
+                    <p
+                      class="text-bprimary text-[16px] font-noto-sans tracking-widest leading-loose"
+                    >
+                      2026.04
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="swiper-slide">
+                <div class="bg-dsecondary flex flex-col">
+                  <img src="src/assets/e1.png" alt="" class="w-full" />
+                  <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+                    <h4
+                      class="font-noto-serif font-semibold text-[20px] leading-relaxed tracking-widest"
+                    >
+                      「観る」という言葉に込めた、<br />
+                      私たちの姿勢について
+                    </h4>
+
+                    <p
+                      class="text-bprimary text-[16px] font-noto-sans tracking-widest leading-loose"
+                    >
+                      2026.04
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="swiper-pagination mt-6"></div>
+          </div>
+        </div>
+
+        <!-- Desktop Grid -->
+        <div class="hidden lg:grid grid-cols-3 gap-5 mt-20">
+          <div class="bg-dsecondary flex flex-col">
+            <img src="src/assets/e1.png" alt="" class="w-full" />
+            <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed tracking-widest"
+              >
+                「観る」という言葉に込めた、<br />
+                私たちの姿勢について
+              </h4>
+
+              <p
+                class="text-bprimary text-[16px] font-noto-sans tracking-widest leading-loose"
+              >
+                2026.04
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-dsecondary flex flex-col">
+            <img src="src/assets/e1.png" alt="" class="w-full" />
+            <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed tracking-widest"
+              >
+                「観る」という言葉に込めた、<br />
+                私たちの姿勢について
+              </h4>
+
+              <p
+                class="text-bprimary text-[16px] font-noto-sans tracking-widest leading-loose"
+              >
+                2026.04
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-dsecondary flex flex-col">
+            <img src="src/assets/e1.png" alt="" class="w-full" />
+            <div class="px-5 py-6 text-wtext flex flex-col gap-4">
+              <h4
+                class="font-noto-serif font-semibold text-[20px] leading-relaxed tracking-widest"
+              >
+                「観る」という言葉に込めた、<br />
+                私たちの姿勢について
+              </h4>
+
+              <p
+                class="text-bprimary text-[16px] font-noto-sans tracking-widest leading-loose"
+              >
+                2026.04
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Button -->
+        <div class="flex justify-center mt-12">
+          <button
+            class="bg-bprimary rounded-sm text-white px-8 md:px-12 py-4 flex items-center gap-4 hover:bg-[#9d6b36] transition"
+          >
+            <span class="text-[16px] md:text-[18px]">すべての品目をみる</span>
+            <span class="text-xl">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- q/a -->
+    <section class="bg-wtext px-6 md:py-40 py-24 md:px-30 relative z-10">
+      <img
+        src="src/assets/fdibi.png"
+        class="absolute top-0 left-0 lg:w-auto w-1/2 -z-10"
+        alt=""
+      />
+      <img
+        src="src/assets/fidism.png"
+        class="absolute top-30 right-0 lg:w-auto w-1/2 -z-10"
+        alt=""
+      />
+      <div class="flex flex-col gap-5 justify-center items-center">
+        <img src="src/assets/itop.svg" alt="" />
+        <p class="font-eb text-[20px] font-medium text-bprimary">FAQ</p>
+        <h1
+          class="font-noto-serif md:text-[48px] text-[36px] font-semibold tracking-widest text-ink text-center"
+        >
+          よくあるご質問
+        </h1>
+        <p
+          class="font-noto-sans text-[16px] font-medium text-btext leading-loose text-center"
+        >
+          ご来店前のご不安事を、少しでも解消できればと思います。<br />
+          掲載内容以外のご質問に関しましては、お電話またはLINEでお気軽にお問い合わせください。
+        </p>
+
+        <div class="max-w-300 mx-auto space-y-6 mt-8">
+          <!-- FAQ Item -->
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-wsecondary">
+            <!-- Question -->
+            <button
+              class="w-full flex justify-between items-center p-4 md:p-6 gap-4"
+            >
+              <div class="flex md:items-center items-start gap-4">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-nsecondary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  Q
+                </div>
+
+                <h3 class="text-left text-[16px] text-ink">
+                  本当に査定だけでも大丈夫ですか？（仮）
+                </h3>
+              </div>
+
+              <span class="text-btext leading-none md:block hidden">──</span>
+              <span class="text-btext leading-none md:hidden block">—</span>
+            </button>
+
+            <!-- Answer -->
+            <div class="border-t-2 border-[#D8D2C7]">
+              <div class="flex md:items-center items-start gap-4 p-4 md:p-6">
+                <div
+                  class="w-8 h-8 md:w-12 md:h-12 bg-bprimary text-white flex justify-center items-center text-[24px] font-semibold shrink-0 font-eb"
+                >
+                  A
+                </div>
+
+                <p class="text-[16px] leading-8 text-btext md:w-[73%]">
+                  こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。こちらに回答内容が入ります。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Duplicate this block for more FAQs -->
+        </div>
+      </div>
+    </section>
+
+    <!-- map -->
+    <section class="bg-wsecondary">
+      <div class="max-w-360 mx-auto">
+        <div class="grid lg:grid-cols-2">
+          <!-- Left -->
+          <div class="px-6 md:px-10 lg:px-30 py-25">
+            <p
+              class="text-bprimary uppercase tracking-[2px] text-center text-[20px] font-eb"
+            >
+              INFORMATION
+            </p>
+
+            <h2
+              class="text-center text-[42px] md:text-[48px] font-noto-serif mt-4 font-semibold"
+            >
+              店舗情報
+            </h2>
+
+            <!-- Information -->
+            <div class="mt-12 space-y-8">
+              <!-- Row -->
+              <div
+                class="grid grid-cols-1 md:grid-cols-[80px_1fr] gap-6 pb-6 border-b border-white text-[16px]"
+              >
+                <h3 class="font-medium text-ink">店舗名</h3>
+
+                <p class="leading-8 text-btext font-medium">
+                  買取 蔵の宮（くらのみや）
+                </p>
+              </div>
+
+              <div
+                class="grid grid-cols-1 md:grid-cols-[80px_1fr] gap-6 pb-6 border-b border-white text-[16px]"
+              >
+                <h3 class="font-medium text-ink">営業時間</h3>
+
+                <p class="leading-8 text-btext font-medium">
+                  10:00-18:00 / 水曜定休
+                </p>
+              </div>
+
+              <div
+                class="grid grid-cols-1 md:grid-cols-[80px_1fr] gap-6 pb-6 border-b border-white text-[16px]"
+              >
+                <h3 class="font-medium text-ink">所在地</h3>
+
+                <p class="leading-8 text-btext font-medium">
+                  〒254-0043 神奈川県平塚市紅谷町12-24<br />
+                  リーフ8 1階
+                </p>
+              </div>
+
+              <div
+                class="grid grid-cols-1 md:grid-cols-[80px_1fr] gap-6 pb-6 border-b border-white text-[16px]"
+              >
+                <h3 class="font-medium text-ink">アクセス</h3>
+
+                <div class="leading-8 text-btext font-medium">
+                  <p>JR「平塚駅」北口より徒歩5分</p>
+                  <p>湘南スターモール商店街内</p>
+                  <p>※ 商店街のメイン通り沿いにございます</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Button -->
+            <div class="mt-12 flex justify-center">
+              <a
+                href="#"
+                class="bg-bprimary text-white px-8 py-4 flex items-center gap-3 hover:bg-[#9A6834] duration-300 text-[18px] font-noto-sans"
+              >
+                Google Mapをみる
+
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-4 h-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M14 3h7v7m0-7L10 14m11 7H3V3"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div class="h-[350px] md:h-[500px] lg:h-auto">
+            <iframe
+              class="w-full h-full"
+              src="https://www.google.com/maps/embed?pb=!1m18..."
+              loading="lazy"
+              allowfullscreen
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="bg-nsecondary px-8 pt-16 md:px-12 md:pb-0">
+      <div
+        class="max-w-360 mx-auto flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10 lg:gap-16"
+      >
+        <!-- Left Image -->
+        <div class="hidden lg:flex justify-center shrink-0">
+          <img src="src/assets/staff.png" alt="" class="w-full" />
+        </div>
+
+        <!-- Content -->
+        <div
+          class="flex-1 text-white flex flex-col items-center justify-center text-center lg:text-left gap-8 lg:gap-12 max-w-175 lg:py-14"
+        >
+          <h2
+            class="text-[26px] sm:text-[32px] md:text-[36px] font-medium font-noto-serif leading-tight text-center"
+          >
+            まずはお気軽にご相談ください
+          </h2>
+
+          <p
+            class="text-[16px] md:text-[18px] leading-8 font-medium font-noto-serif"
+          >
+            「査定だけ」「ちょっと聞いてみたいだけ」も大歓迎です。<br
+              class="hidden sm:block"
+            />
+            11年の経験をもつ店主が、心を込めてお応えいたします
+          </p>
+
+          <div
+            class="flex flex-col xl:flex-row items-center gap-5 xl:gap-8 w-full justify-center"
+          >
+            <p
+              class="text-[28px] md:text-[32px] font-medium font-eb whitespace-nowrap"
+            >
+              <span class="text-base">📞</span>
+              0463-71-667
+            </p>
+
+            <a
+              href="#"
+              class="bg-bprimary hover:bg-[#9c6733] transition-all duration-300 text-white text-[16px] md:text-[18px] font-medium font-noto-sans px-8 py-4 rounded flex items-center gap-3 whitespace-nowrap"
+            >
+              LINEで相談する
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 3h7v7m0-7L10 14m11 7H3V3"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="hidden lg:flex justify-center shrink-0">
+          <img src="src/assets/item.png" alt="" class="w-full" />
+        </div>
+
+        <!-- Mobile Images -->
+        <div class="flex lg:hidden justify-center items-end w-full mt-6">
+          <img src="src/assets/staff.png" alt="" class="w-[50%] max-w-45" />
+
+          <img src="src/assets/item.png" alt="" class="w-[50%] max-w-45" />
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-dsecondary text-white relative px-8 lg:px-10 py-14 lg:py-20"
+    >
+      <div class="max-w-360 mx-auto">
+        <div class="grid lg:grid-cols-[1.4fr_1fr] gap-12">
+          <!-- Left -->
+          <div>
+            <!-- Logo -->
+            <div
+              class="flex md:flex-row flex-col justify-start items-center gap-10"
+            >
+              <img src="src/assets/folo.svg" alt="" class="h-12" />
+              <p class="text-[24px] font-semibold font-noto-serif">
+                <span class="text-bprimary">観る</span>ことに、<span
+                  class="text-bprimary"
+                  >真剣</span
+                >
+                です。
+              </p>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex md:flex-row flex-col items-center gap-4 mt-10">
+              <h2 class="text-[30px] font-light">
+                <span class="text-[18px]">📞</span> 0463-71-6678
+              </h2>
+
+              <p class="text-[16px] font-noto-sans">
+                <span class="text-lbtext">営業時間 </span> 10:00-18:00 ｜
+                <span class="text-lbtext">定休日</span> 水曜日
+              </p>
+            </div>
+
+            <!-- Address -->
+            <div class="mt-8 space-y-3 text-[15px] leading-8 text-[#E5E5E5]">
+              <p class="text-center md:text-left">
+                〒254-0043　 神奈川県平塚市紅谷町12-24 リーフ８
+                １階（湘南スターモール商店街内）
+              </p>
+
+              <p class="text-center md:text-left">
+                <span class="text-lbtext">古物商許可番号</span>
+
+                452680013674
+              </p>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div
+            class="md:grid grid-cols-3 gap-8 lg:border-l border-white/10 lg:pl-12 hidden"
+          >
+            <!-- About -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                ABOUT
+              </h3>
+
+              <ul class="space-y-4">
+                <li><a href="#">ご挨拶</a></li>
+
+                <li><a href="#">選ばれる理由</a></li>
+
+                <li><a href="#">店舗のご案内</a></li>
+
+                <li><a href="#">コラム</a></li>
+              </ul>
+            </div>
+
+            <!-- Service -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                SERVICE
+              </h3>
+
+              <ul class="space-y-4">
+                <li><a href="#">買取品目</a></li>
+
+                <li><a href="#">買取実績</a></li>
+
+                <li><a href="#">金相場</a></li>
+
+                <li><a href="#">よくあるご質問</a></li>
+              </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
+                CONTACT
+              </h3>
+
+              <ul class="space-y-4">
+                <li>
+                  <a href="#" class="flex items-center gap-2">
+                    LINEで相談する ↗
+                  </a>
+                </li>
+
+                <li><a href="#">お電話で相談する</a></li>
+
+                <li><a href="#">お問い合わせフォーム</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="mt-20 text-sm text-lbtext text-center md:text-left">
+          © 買取蔵の宮 All Rights Reserved.
+        </div>
+      </div>
+
+      <!-- Back to top -->
+      <a href="#top" class="absolute right-5 top-5 lg:right-10 lg:top-6">
+        <img src="src/assets/footer.svg" alt="" />
+      </a>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
