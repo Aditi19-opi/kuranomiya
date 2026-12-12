@@ -1,10 +1,9 @@
+import "swiper/css";
+import "swiper/css/pagination";
 import "./style.css";
 
 import Swiper from "swiper";
 import { Pagination, Autoplay } from "swiper/modules";
-
-import "swiper/css";
-import "swiper/css/pagination";
 
 const prefersReducedMotion = window.matchMedia(
   "(prefers-reduced-motion: reduce)"
@@ -13,65 +12,101 @@ const prefersReducedMotion = window.matchMedia(
 // =========================================================
 // 1. Swiper Carousels (initialized only when present in DOM)
 // =========================================================
-function initSwiper(selector, options) {
-  const el = document.querySelector(selector);
-  if (!el) return null;
+const swiperInstances = [];
 
-  return new Swiper(el, {
-    modules: [Pagination, Autoplay],
-    speed: prefersReducedMotion ? 0 : 800,
-    autoplay: prefersReducedMotion
-      ? false
-      : {
-          delay: 2500,
-          disableOnInteraction: false,
-          pauseOnMouseEnter: true,
-        },
-    ...options,
+function initSwiper(selector, options) {
+  const elements = document.querySelectorAll(selector);
+  if (elements.length === 0) return [];
+
+  const created = [];
+
+  elements.forEach((el) => {
+    const paginationEl = el.querySelector(".swiper-pagination");
+
+    const instance = new Swiper(el, {
+      modules: [Pagination, Autoplay],
+      speed: prefersReducedMotion ? 0 : 700,
+      rewind: true,
+      grabCursor: true,
+      watchOverflow: true,
+      observer: true,
+      observeParents: true,
+      observeSlideChildren: true,
+      resizeObserver: true,
+      updateOnWindowResize: true,
+      autoplay: prefersReducedMotion
+        ? false
+        : {
+            delay: 3000,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          },
+      ...options,
+      pagination: paginationEl
+        ? {
+            el: paginationEl,
+            clickable: true,
+          }
+        : false,
+    });
+
+    // Re-sync layout & autoplay when a responsive container toggles from display:none to visible
+    if ("ResizeObserver" in window) {
+      let wasHidden = el.offsetWidth === 0;
+      const ro = new ResizeObserver(() => {
+        const isVisible = el.offsetWidth > 0;
+        if (isVisible && wasHidden) {
+          instance.update();
+          instance.pagination?.render();
+          instance.pagination?.update();
+          if (!prefersReducedMotion && instance.autoplay) {
+            instance.autoplay.start();
+          }
+        }
+        wasHidden = !isVisible;
+      });
+      ro.observe(el);
+    }
+
+    created.push(instance);
+    swiperInstances.push(instance);
   });
+
+  return created;
 }
 
 initSwiper(".newsSwiper", {
-  slidesPerView: 1.1,
+  slidesPerView: 1.12,
   spaceBetween: 16,
-  loop: true,
-  pagination: {
-    el: ".newsSwiper .swiper-pagination",
-    clickable: true,
+  breakpoints: {
+    640: { slidesPerView: 1.6, spaceBetween: 20 },
+    768: { slidesPerView: 2.1, spaceBetween: 24 },
   },
 });
 
 initSwiper(".watchSwiper", {
-  slidesPerView: 1.1,
+  slidesPerView: 1.12,
   spaceBetween: 16,
-  loop: true,
-  pagination: {
-    el: ".watchSwiper .swiper-pagination",
-    clickable: true,
+  breakpoints: {
+    640: { slidesPerView: 1.6, spaceBetween: 20 },
+    768: { slidesPerView: 2.1, spaceBetween: 24 },
   },
 });
 
 initSwiper(".storySwiper", {
-  slidesPerView: 1.1,
+  slidesPerView: 1.12,
   spaceBetween: 16,
-  loop: true,
-  pagination: {
-    el: ".storySwiper .swiper-pagination",
-    clickable: true,
+  breakpoints: {
+    640: { slidesPerView: 1.6, spaceBetween: 20 },
   },
 });
 
 initSwiper(".categorySwiper", {
-  slidesPerView: 1,
+  slidesPerView: 1.12,
   spaceBetween: 16,
-  loop: true,
-  pagination: {
-    el: ".categorySwiper .swiper-pagination",
-    clickable: true,
-  },
   breakpoints: {
-    640: { slidesPerView: 1.25 },
-    768: { slidesPerView: 2 },
+    640: { slidesPerView: 1.6, spaceBetween: 20 },
+    768: { slidesPerView: 2.2, spaceBetween: 24 },
   },
 });
 

@@ -111,33 +111,57 @@
   background-color: rgba(255, 252, 245, 0.96);
 }
 
-/* Unified Swiper pagination styling */
-.newsSwiper,
-.watchSwiper,
-.storySwiper,
-.categorySwiper {
+/* Unified Swiper pagination & layout styling */
+.swiper.newsSwiper,
+.swiper.watchSwiper,
+.swiper.storySwiper,
+.swiper.categorySwiper {
+  --swiper-pagination-color: var(--color-bprimary);
+  --swiper-pagination-bottom: 0px;
+  --swiper-pagination-bullet-inactive-color: #d9d9d9;
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  padding-top: 6px;
   padding-bottom: 46px;
+  padding-inline: 2px;
 }
 
-.categorySwiper {
+.swiper.categorySwiper {
   padding-bottom: 50px;
 }
 
-.categorySwiper .swiper-slide {
-  height: auto;
+.swiper.newsSwiper .swiper-wrapper,
+.swiper.watchSwiper .swiper-wrapper,
+.swiper.storySwiper .swiper-wrapper,
+.swiper.categorySwiper .swiper-wrapper {
+  align-items: stretch;
 }
 
-.newsSwiper .swiper-pagination,
-.watchSwiper .swiper-pagination,
-.storySwiper .swiper-pagination,
-.categorySwiper .swiper-pagination {
+.swiper.newsSwiper .swiper-slide,
+.swiper.watchSwiper .swiper-slide,
+.swiper.storySwiper .swiper-slide,
+.swiper.categorySwiper .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+.swiper.newsSwiper .swiper-slide > *,
+.swiper.watchSwiper .swiper-slide > *,
+.swiper.storySwiper .swiper-slide > *,
+.swiper.categorySwiper .swiper-slide > * {
+  width: 100%;
+}
+
+.swiper.newsSwiper .swiper-pagination,
+.swiper.watchSwiper .swiper-pagination,
+.swiper.storySwiper .swiper-pagination,
+.swiper.categorySwiper .swiper-pagination {
   bottom: 0 !important;
 }
 
-.newsSwiper .swiper-pagination-bullet,
-.watchSwiper .swiper-pagination-bullet,
-.storySwiper .swiper-pagination-bullet,
-.categorySwiper .swiper-pagination-bullet {
+.swiper.newsSwiper .swiper-pagination-bullet,
+.swiper.watchSwiper .swiper-pagination-bullet,
+.swiper.storySwiper .swiper-pagination-bullet,
+.swiper.categorySwiper .swiper-pagination-bullet {
   width: 10px;
   height: 10px;
   background: #d9d9d9;
@@ -145,10 +169,10 @@
   transition: width 0.3s ease, background-color 0.3s ease;
 }
 
-.newsSwiper .swiper-pagination-bullet-active,
-.watchSwiper .swiper-pagination-bullet-active,
-.storySwiper .swiper-pagination-bullet-active,
-.categorySwiper .swiper-pagination-bullet-active {
+.swiper.newsSwiper .swiper-pagination-bullet-active,
+.swiper.watchSwiper .swiper-pagination-bullet-active,
+.swiper.storySwiper .swiper-pagination-bullet-active,
+.swiper.categorySwiper .swiper-pagination-bullet-active {
   width: 26px;
   border-radius: 9999px;
   background: var(--color-bprimary);
