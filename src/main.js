@@ -1,7 +1,3 @@
-import "swiper/css";
-import "swiper/css/pagination";
-import "./style.css";
-
 import Swiper from "swiper";
 import { Pagination, Autoplay } from "swiper/modules";
 
