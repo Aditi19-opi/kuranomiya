@@ -1,739 +1,410 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    <meta
+      name="description"
+      content="本日の金・プラチナ・銀の1gあたり買取相場価格を掲載しています。K24・K18・K14などの純度別参考価格をご確認いただけます。"
     />
-    <title>price</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <title>本日の金・プラチナ・銀買取相場｜買取 蔵の宮（くらのみや）</title>
   </head>
 
-  <body class="overflow-x-hidden" id="top">
-    <header class="px-7 py-4">
-      <nav class="flex justify-between items-center">
-        <img src="src/assets/logo.svg" alt="" />
-        <div
-          class="text-[16px] hidden lg:flex justify-center gap-7 items-center font-noto-sans"
-        >
-          <a href="#">買取品目</a>
-          <a href="#">選ばれる理由</a>
-          <a href="#">金相場</a>
-          <a href="#">買取実績</a>
-          <a href="#">コラム</a>
-          <a href="#">アクセス</a>
-          <a href="#">📞 0463-71-6678</a>
-          <a href="#" class="bg-bprimary p-2 text-wtext flex items-center gap-4"
-            >LINEで相談する
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              class="w-4 h-4"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M14 3h7v7m0-7L10 14m11 7H3V3"
-              />
+  <body class="bg-wtext text-ink antialiased overflow-x-hidden" id="top">
+    <div
+      id="scrollProgress"
+      class="fixed top-0 left-0 right-0 h-[2px] bg-bprimary z-50 origin-left scale-x-0 pointer-events-none"
+      aria-hidden="true"
+    ></div>
+
+    <header id="siteHeader" class="site-header sticky top-0 z-40 bg-wtext/92 backdrop-blur-md border-b border-border/70 transition-all duration-300">
+      <nav class="max-w-360 mx-auto px-5 md:px-8 py-3.5 flex justify-between items-center gap-4" aria-label="メインナビゲーション">
+        <a href="/" class="shrink-0 flex items-center transition-opacity hover:opacity-85" aria-label="買取 蔵の宮 ホーム">
+          <img src="src/assets/logo.svg" alt="買取 蔵の宮" class="h-9 md:h-10 w-auto" />
+        </a>
+
+        <div class="hidden lg:flex items-center gap-6 xl:gap-7 text-[15px] font-noto-sans font-medium text-ink">
+          <a href="/gold.html" class="nav-link hover:text-bprimary">買取品目</a>
+          <a href="/#reasons" class="nav-link hover:text-bprimary">選ばれる理由</a>
+          <a href="/price.html" class="nav-link hover:text-bprimary" aria-current="page">金相場</a>
+          <a href="/achieve.html" class="nav-link hover:text-bprimary">買取実績</a>
+          <a href="/about.html" class="nav-link hover:text-bprimary">店舗案内</a>
+          <a href="/about.html#access" class="nav-link hover:text-bprimary">アクセス</a>
+
+          <div class="h-5 w-px bg-border mx-1" aria-hidden="true"></div>
+
+          <a href="tel:0463716678" class="flex items-center gap-1.5 font-eb text-[18px] tracking-wide text-dsecondary hover:text-bprimary transition-colors whitespace-nowrap">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-bprimary" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
             </svg>
-            ></a
-          >
+            0463-71-6678
+          </a>
+
+          <a href="/contact.html" class="group bg-bprimary hover:bg-bprimary-dark active:scale-[0.98] text-wtext px-4 py-2.5 rounded-sm flex items-center gap-2.5 transition-all duration-200 shadow-sm whitespace-nowrap">
+            <span>LINE・Webで相談</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3h7v7m0-7L10 14m11 7H3V3" />
+            </svg>
+          </a>
         </div>
-        <button id="menuBtn" class="block lg:hidden">
-          <img src="src/assets/btn.png" alt="" />
+
+        <button id="menuBtn" type="button" class="lg:hidden inline-flex items-center justify-center p-2 rounded-sm border border-border/80 bg-white/70 hover:bg-wsecondary transition-colors" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileMenu">
+          <img src="src/assets/btn.png" alt="" class="w-7 h-7 object-contain" />
         </button>
       </nav>
     </header>
 
-    <!-- Mobile Menu -->
-    <div
-      id="mobileMenu"
-      class="fixed inset-0 bg-dsecondary text-wtext z-50 translate-x-full transition-transform duration-300 lg:hidden overflow-y-auto"
-    >
-      <!-- Close -->
-      <div class="flex justify-end p-6">
-        <button id="closeBtn">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            class="w-8 h-8"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.5"
-              d="M6 6l12 12M18 6L6 18"
-            />
+    <div id="menuBackdrop" class="fixed inset-0 bg-dsecondary/50 backdrop-blur-xs z-40 opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden" aria-hidden="true"></div>
+
+    <div id="mobileMenu" class="fixed inset-0 sm:left-auto sm:max-w-md w-full bg-dsecondary text-wtext z-50 translate-x-full transition-transform duration-300 ease-out lg:hidden overflow-y-auto shadow-2xl" aria-hidden="true" role="dialog" aria-label="モバイルメニュー">
+      <div class="flex justify-between items-center px-6 py-5 border-b border-white/10">
+        <img src="src/assets/folo.svg" alt="買取 蔵の宮" class="h-8 w-auto" />
+        <button id="closeBtn" type="button" class="p-2 rounded-sm text-wtext hover:text-bprimary hover:bg-white/5 transition-colors" aria-label="メニューを閉じる">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 6l12 12M18 6L6 18" />
           </svg>
         </button>
       </div>
-
-      <div
-        class="grid grid-cols-1 sm:grid-cols-2 items-baseline text-center pb-16 text-[16px] font-noto-sans font-medium"
-      >
-        <!-- Top Links -->
-        <div class="space-y-5 text-lg font-medium">
-          <a href="/" class="block">ホーム</a>
-          <a href="#" class="block">アクセス</a>
+      <div class="px-6 py-8 space-y-8 font-noto-sans">
+        <div class="grid grid-cols-2 gap-3 text-center">
+          <a href="/" class="py-3 px-4 rounded-sm bg-white/5 border border-white/10 hover:border-bprimary transition-colors text-base font-medium">ホーム</a>
+          <a href="/about.html#access" class="py-3 px-4 rounded-sm bg-white/5 border border-white/10 hover:border-bprimary transition-colors text-base font-medium">アクセス</a>
         </div>
-
-        <!-- ABOUT -->
-        <div class="mt-14">
-          <a href="/about.html" class="text-bprimary tracking-widest mb-10"
-            >ABOUT</a
-          >
-
-          <div class="space-y-5 text-lg text-wtext">
-            <a href="#" class="block">ご挨拶</a>
-            <a href="#" class="block">選ばれる理由</a>
-            <a href="#" class="block">店舗のご案内</a>
-            <a href="#" class="block">コラム</a>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <div>
+            <p class="font-eb text-xs text-bprimary tracking-[0.2em] mb-4">ABOUT</p>
+            <div class="space-y-3.5 text-base">
+              <a href="/about.html" class="block hover:text-bprimary transition-colors">店主ご挨拶・店舗紹介</a>
+              <a href="/#reasons" class="block hover:text-bprimary transition-colors">選ばれる理由</a>
+              <a href="/about.html#gallery" class="block hover:text-bprimary transition-colors">店内のご案内</a>
+              <a href="/#column" class="block hover:text-bprimary transition-colors">コラム</a>
+            </div>
+          </div>
+          <div>
+            <p class="font-eb text-xs text-bprimary tracking-[0.2em] mb-4">SERVICE</p>
+            <div class="space-y-3.5 text-base">
+              <a href="/gold.html" class="block hover:text-bprimary transition-colors">買取品目（金・プラチナ）</a>
+              <a href="/achieve.html" class="block hover:text-bprimary transition-colors">買取実績</a>
+              <a href="/price.html" class="block hover:text-bprimary transition-colors">本日の金相場</a>
+              <a href="/#faq" class="block hover:text-bprimary transition-colors">よくあるご質問</a>
+            </div>
           </div>
         </div>
-
-        <!-- SERVICE -->
-        <div class="mt-14">
-          <p class="text-bprimary tracking-widest mb-3">SERVICE</p>
-
-          <div class="space-y-5 text-lg">
-            <a href="#" class="block">買取品目</a>
-            <a href="#" class="block">買取実績</a>
-            <a href="#" class="block">金相場</a>
-            <a href="#" class="block">よくあるご質問</a>
-          </div>
-        </div>
-
-        <!-- CONTACT -->
-        <div class="mt-14">
-          <a href="/contact.html" class="text-bprimary tracking-widest mb-7"
-            >CONTACT</a
-          >
-
-          <div class="space-y-5 text-lg">
-            <a href="#" class="flex items-center justify-center gap-2">
-              LINEで相談する
-
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="w-4 h-4"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M14 3h7v7m0-7L10 14m11 7H3V3"
-                />
-              </svg>
-            </a>
-
-            <a href="#" class="block">お電話で相談する</a>
-
-            <a href="#" class="block">お問い合わせフォーム</a>
-          </div>
+        <div class="pt-6 border-t border-white/10 space-y-3">
+          <p class="font-eb text-xs text-bprimary tracking-[0.2em]">CONTACT</p>
+          <a href="/contact.html" class="w-full py-3.5 px-5 bg-bprimary hover:bg-bprimary-dark text-wtext rounded-sm flex items-center justify-center gap-2 font-medium transition-colors">
+            <span>LINE・お問い合わせフォーム</span>
+          </a>
+          <a href="tel:0463716678" class="w-full py-3 px-5 bg-white/5 border border-white/15 hover:border-bprimary rounded-sm flex items-center justify-center gap-2 font-eb text-xl tracking-wider transition-colors">
+            <span>TEL 0463-71-6678</span>
+          </a>
         </div>
       </div>
     </div>
 
-    <!-- hero -->
-    <section class="relative z-10 max-h-[365px] h-full">
-      <img
-        src="src/assets/hero.png"
-        class="absolute top-0 right-0 -z-10 lg:block hidden"
-        alt=""
-      />
-      <img
-        src="src/assets/cutlogo.png"
-        class="absolute top-0 right-0 -z-10 lg:hidden block"
-        alt=""
-      />
-      <div>
-        <p
-          class="font-noto-sans font-medium text-[14px] p-10 text-btext md:block hidden"
-        >
-          ホーム ＞ 買取実績
-        </p>
-        <div
-          class="flex md:flex-row flex-col md:items-end items-start md:gap-16 gap-5 p-8 pb-0 md:px-20 md:pt-5"
-        >
-          <div class="flex flex-col items-center justify-start md:gap-7 gap-5">
-            <img src="src/assets/itop.svg" class="w-22" alt="" />
-            <h1
-              class="font-noto-serif md:text-[48px] text-[36px] whitespace-nowrap"
-            >
-              金相場
-            </h1>
-          </div>
-          <p
-            class="font-noto-sans font-medium leading-loose tracking-wider md:text-[18px] text-[16px] text-btext"
-          >
-            本日の金・プラチナ・銀の1gあたりの買取相場価格を掲載しております。<br />
-            毎日更新しておりますので、売却の際はご参考ください。
-          </p>
-        </div>
-        <h1
-          class="font-eb md:text-[96px] text-[64px] font-medium text-wsecondary"
-        >
-          GOLD PRICE
-        </h1>
-      </div>
-    </section>
+    <main>
+      <!-- Hero -->
+      <section class="relative overflow-hidden bg-wtext border-b border-border/70">
+        <img src="src/assets/hero.png" class="absolute top-0 right-0 -z-0 lg:block hidden opacity-85 pointer-events-none" alt="" />
+        <img src="src/assets/cutlogo.png" class="absolute top-0 right-0 -z-0 lg:hidden block opacity-85 pointer-events-none" alt="" />
 
-    <!-- gold -->
-    <section class="px-6 md:py-40 py-24 md:px-30 bg-wsecondary">
-      <div
-        class="max-w-300 mx-auto w-full flex flex-col justify-center items-center gap-20"
-      >
-        <div class="flex flex-col gap-10">
-          <p
-            class="font-noto-sans text-[16px] font-medium tracking-wider text-btext text-center"
-          >
-            ※
-            表示価格は店頭買取の参考価格です。純度・状態により実際の査定額は変動します。
-          </p>
-          <span
-            class="font-noto-sans text-[16px] font-medium tracking-wider text-btext bg-wtext py-3 px-4 md:px-0 leading-10 text-center"
-          >
-            <span class="text-bprimary">最終更新</span> 　2026年6月3日　9:00
-            AM　｜<span class="text-bprimary">　情報元</span>　業界標準価格
-          </span>
-        </div>
+        <div class="relative z-10 max-w-360 mx-auto px-5 md:px-14 pt-6 pb-8">
+          <nav aria-label="パンくずリスト" class="text-[13px] md:text-[14px] font-medium text-btext mb-8">
+            <a href="/" class="hover:text-bprimary transition-colors">ホーム</a>
+            <span class="mx-2 text-border">＞</span>
+            <span class="text-ink">金相場</span>
+          </nav>
 
-        <!-- gold -->
-        <div class="flex flex-col gap-5 justify-center items-center">
-          <img src="src/assets/itop.svg" class="mb-4 md:w-auto w-25" alt="" />
-          <p class="font-eb text-[20px] font-medium text-nsecondary">GOLD</p>
-          <h1
-            class="font-noto-serif md:text-[48px] text-[36px] font-semibold tracking-widest text-center text-ink"
-          >
-            本日の「金」買取相場
-          </h1>
-          <p
-            class="md:block hidden text-[24px] -mt-5 font-noto-sans font-normal tracking-widest leading-loose text-center text-btext"
-          >
-            （1gあたり）
-          </p>
-          <div
-            class="grid grid-cols-[382px] xl:grid-cols-[600px_600px] mt-10 font-noto-sans"
-          >
-            <!-- Left Table -->
-            <div>
-              <div class="grid grid-cols-2">
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K24
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] py-4 border border-border font-medium"
-                >
-                  25,070<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K23
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  24,109<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K22
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  23,048<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K21.6
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  22,492<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K20
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  20,571<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K18
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  18,929<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K17
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  16,680<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K14
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  14,658<span class="text-[16px]">円</span>
-                </div>
-              </div>
+          <div class="flex md:flex-row flex-col md:items-end items-start gap-6 md:gap-14 fade-up">
+            <div class="flex flex-col items-start md:items-center gap-3">
+              <img src="src/assets/itop.svg" class="w-20" alt="" />
+              <h1 class="font-noto-serif text-[34px] md:text-[48px] font-semibold whitespace-nowrap">
+                金相場
+              </h1>
             </div>
-
-            <!-- Right Table -->
-            <div>
-              <div class="grid grid-cols-2">
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K12
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  11,372<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K10
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  10,159<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K9
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  9,123<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K8
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  6,773<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K7
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  6,318<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K5
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  3,285<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K18WG
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  18,904<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-bprimary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K14WG
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  14,327<span class="text-[16px]">円</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- platium -->
-        <div class="flex flex-col gap-5 justify-center items-center">
-          <img src="src/assets/itop.svg" class="mb-4 md:w-auto w-25" alt="" />
-          <p class="font-eb text-[20px] font-medium text-nsecondary">
-            PLATINUM
-          </p>
-          <h1
-            class="font-noto-serif md:text-[48px] text-[36px] font-semibold tracking-widest text-center text-ink"
-          >
-            本日の「金」買取相場
-          </h1>
-          <p
-            class="md:block hidden text-[24px] -mt-5 font-noto-sans font-normal tracking-widest leading-loose text-center text-btext"
-          >
-            （1gあたり）
-          </p>
-          <div
-            class="grid grid-cols-[382px] xl:grid-cols-[600px_600px] mt-10 font-noto-sans"
-          >
-            <!-- Left Table -->
-            <div>
-              <div class="grid grid-cols-2">
-                <div
-                  class="bg-nsecondary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K24
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] py-4 border border-border font-medium"
-                >
-                  25,070<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-nsecondary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K23
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  24,109<span class="text-[16px]">円</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right Table -->
-            <div>
-              <div class="grid grid-cols-2">
-                <div
-                  class="bg-nsecondary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K12
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  11,372<span class="text-[16px]">円</span>
-                </div>
-
-                <div
-                  class="bg-nsecondary text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K10
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  10,159<span class="text-[16px]">円</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- silver -->
-        <div class="flex flex-col gap-5 justify-center items-center">
-          <img src="src/assets/itop.svg" class="mb-4 md:w-auto w-25" alt="" />
-          <p class="font-eb text-[20px] font-medium text-nsecondary">SILVER</p>
-          <h1
-            class="font-noto-serif md:text-[48px] text-[36px] font-semibold tracking-widest text-center text-ink"
-          >
-            本日の「金」買取相場
-          </h1>
-          <p
-            class="md:block hidden text-[24px] -mt-5 font-noto-sans font-normal tracking-widest leading-loose text-center text-btext"
-          >
-            （1gあたり）
-          </p>
-          <div
-            class="grid grid-cols-[382px] xl:grid-cols-[600px_600px] mt-10 font-noto-sans"
-          >
-            <!-- Left Table -->
-            <div>
-              <div class="grid grid-cols-2">
-                <div
-                  class="bg-btext text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K24
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] py-4 border border-border font-medium"
-                >
-                  25,070<span class="text-[16px]">円</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right Table -->
-            <div>
-              <div class="grid grid-cols-2">
-                <div
-                  class="bg-btext text-wtext text-[18px] font-bold text-center py-4 border border-border"
-                >
-                  K12
-                </div>
-                <div
-                  class="bg-wtext text-center text-[24px] font-medium py-4 border border-border"
-                >
-                  11,372<span class="text-[16px]">円</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- contact -->
-    <section class="bg-nsecondary px-8 pt-16 md:px-12 md:pb-0">
-      <div
-        class="max-w-360 mx-auto flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10 lg:gap-16"
-      >
-        <!-- Left Image -->
-        <div class="hidden lg:flex justify-center shrink-0">
-          <img src="src/assets/staff.png" alt="" class="w-full" />
-        </div>
-
-        <!-- Content -->
-        <div
-          class="flex-1 text-white flex flex-col items-center justify-center text-center lg:text-left gap-8 lg:gap-12 max-w-175 lg:py-14"
-        >
-          <h2
-            class="text-[26px] sm:text-[32px] md:text-[36px] font-medium font-noto-serif leading-tight text-center"
-          >
-            まずはお気軽にご相談ください
-          </h2>
-
-          <p
-            class="text-[16px] md:text-[18px] leading-8 font-medium font-noto-serif"
-          >
-            「査定だけ」「ちょっと聞いてみたいだけ」も大歓迎です。<br
-              class="hidden sm:block"
-            />
-            11年の経験をもつ店主が、心を込めてお応えいたします
-          </p>
-
-          <div
-            class="flex flex-col xl:flex-row items-center gap-5 xl:gap-8 w-full justify-center"
-          >
-            <p
-              class="text-[28px] md:text-[32px] font-medium font-eb whitespace-nowrap"
-            >
-              <span class="text-base">📞</span>
-              0463-71-667
+            <p class="font-noto-sans font-medium leading-[1.9] tracking-wide text-[15px] md:text-[17px] text-btext max-w-2xl pb-1">
+              本日の金・プラチナ・銀の1gあたりの買取参考相場を掲載しております。<br class="hidden sm:inline" />
+              毎日更新しておりますので、ご売却をご検討の際にご参考ください。
             </p>
+          </div>
 
-            <a
-              href="#"
-              class="bg-bprimary hover:bg-[#9c6733] transition-all duration-300 text-white text-[16px] md:text-[18px] font-medium font-noto-sans px-8 py-4 rounded flex items-center gap-3 whitespace-nowrap"
-            >
-              LINEで相談する
+          <p class="font-eb text-[52px] sm:text-[72px] md:text-[96px] font-medium text-wsecondary leading-none mt-6 select-none">
+            GOLD PRICE
+          </p>
+        </div>
+      </section>
 
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="w-4 h-4"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M14 3h7v7m0-7L10 14m11 7H3V3"
-                />
-              </svg>
-            </a>
+      <!-- Prices -->
+      <section class="px-5 md:px-10 py-16 md:py-28 bg-wsecondary">
+        <div class="max-w-300 mx-auto w-full space-y-20">
+          <!-- Meta & Highlights -->
+          <div class="space-y-8 fade-up">
+            <div class="flex flex-col items-center text-center gap-4">
+              <p class="font-noto-sans text-[14px] md:text-[15px] font-medium text-btext">
+                ※ 表示価格は店頭買取の参考価格です。純度・状態により実際の査定額は変動します。
+              </p>
+              <div class="inline-flex flex-wrap justify-center items-center gap-x-4 gap-y-1 bg-wtext border border-border px-6 py-3 rounded-sm text-[14px] md:text-[15px] font-medium text-btext">
+                <span><strong class="text-bprimary">最終更新</strong> 2026年6月3日 9:00 AM</span>
+                <span class="hidden sm:inline text-border">｜</span>
+                <span><strong class="text-bprimary">情報元</strong> 業界標準価格</span>
+              </div>
+            </div>
+
+            <!-- Top 3 Summary Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+              <div class="bg-white border border-border border-t-4 border-t-bprimary p-6 rounded-sm card-elevated">
+                <p class="font-eb text-xs tracking-[0.2em] text-bprimary uppercase">K24 / PURE GOLD</p>
+                <p class="font-eb text-3xl md:text-4xl font-semibold text-dsecondary tabular-nums mt-2">
+                  <span data-count="25070">25,070</span><span class="text-base font-noto-sans font-medium ml-1">円 / 1g</span>
+                </p>
+              </div>
+              <div class="bg-white border border-border border-t-4 border-t-bprimary p-6 rounded-sm card-elevated">
+                <p class="font-eb text-xs tracking-[0.2em] text-bprimary uppercase">K18 / 18K GOLD</p>
+                <p class="font-eb text-3xl md:text-4xl font-semibold text-dsecondary tabular-nums mt-2">
+                  <span data-count="18929">18,929</span><span class="text-base font-noto-sans font-medium ml-1">円 / 1g</span>
+                </p>
+              </div>
+              <div class="bg-white border border-border border-t-4 border-t-nsecondary p-6 rounded-sm card-elevated">
+                <p class="font-eb text-xs tracking-[0.2em] text-nsecondary uppercase">K14 / 14K GOLD</p>
+                <p class="font-eb text-3xl md:text-4xl font-semibold text-dsecondary tabular-nums mt-2">
+                  <span data-count="14658">14,658</span><span class="text-base font-noto-sans font-medium ml-1">円 / 1g</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gold Table -->
+          <div id="gold" class="flex flex-col gap-4 items-center fade-up">
+            <img src="src/assets/itop.svg" class="w-20 md:w-24" alt="" />
+            <p class="font-eb text-[18px] md:text-[20px] tracking-[0.22em] font-medium text-nsecondary">GOLD</p>
+            <h2 class="font-noto-serif text-[30px] md:text-[44px] font-semibold tracking-widest text-center text-ink">
+              本日の「金」買取相場
+            </h2>
+            <p class="text-[16px] md:text-[20px] font-noto-sans text-btext -mt-2">（1gあたり）</p>
+
+            <div class="w-full grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6 font-noto-sans">
+              <div class="bg-wtext border border-border overflow-hidden rounded-sm shadow-xs">
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K24</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">25,070<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K23</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">24,109<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K22</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">23,048<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K21.6</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">22,492<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K20</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">20,571<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K18</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">18,929<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K17</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">16,680<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K14</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">14,658<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+              </div>
+
+              <div class="bg-wtext border border-border overflow-hidden rounded-sm shadow-xs">
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K12</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">11,372<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K10</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">10,159<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K9</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">9,123<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K8</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">6,773<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K7</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">6,318<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K5</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">3,285<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center border-b border-border hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K18WG</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">18,904<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+                <div class="grid grid-cols-2 items-center hover:bg-wsoft transition-colors">
+                  <div class="bg-bprimary text-wtext text-[17px] font-bold text-center py-4">K14WG</div>
+                  <div class="text-center text-[22px] md:text-[24px] py-4 font-medium tabular-nums">14,327<span class="text-[15px] ml-0.5">円</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Platinum -->
+          <div id="platinum" class="flex flex-col gap-4 items-center fade-up">
+            <img src="src/assets/itop.svg" class="w-20 md:w-24" alt="" />
+            <p class="font-eb text-[18px] md:text-[20px] tracking-[0.22em] font-medium text-nsecondary">PLATINUM</p>
+            <h2 class="font-noto-serif text-[30px] md:text-[44px] font-semibold tracking-widest text-center text-ink">
+              本日の「プラチナ」買取相場
+            </h2>
+            <p class="text-[16px] md:text-[20px] font-noto-sans text-btext -mt-2">（純度別・店頭査定）</p>
+
+            <div class="w-full grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6 font-noto-sans">
+              <div class="bg-wtext border border-border overflow-hidden rounded-sm shadow-xs">
+                <div class="grid grid-cols-2 items-center border-b border-border">
+                  <div class="bg-nsecondary text-wtext text-[17px] font-bold text-center py-4">Pt1000</div>
+                  <div class="text-center text-[15px] md:text-[17px] py-4 font-medium text-btext">当日相場にてご案内</div>
+                </div>
+                <div class="grid grid-cols-2 items-center">
+                  <div class="bg-nsecondary text-wtext text-[17px] font-bold text-center py-4">Pt950</div>
+                  <div class="text-center text-[15px] md:text-[17px] py-4 font-medium text-btext">当日相場にてご案内</div>
+                </div>
+              </div>
+              <div class="bg-wtext border border-border overflow-hidden rounded-sm shadow-xs">
+                <div class="grid grid-cols-2 items-center border-b border-border">
+                  <div class="bg-nsecondary text-wtext text-[17px] font-bold text-center py-4">Pt900</div>
+                  <div class="text-center text-[15px] md:text-[17px] py-4 font-medium text-btext">当日相場にてご案内</div>
+                </div>
+                <div class="grid grid-cols-2 items-center">
+                  <div class="bg-nsecondary text-wtext text-[17px] font-bold text-center py-4">Pt850</div>
+                  <div class="text-center text-[15px] md:text-[17px] py-4 font-medium text-btext">当日相場にてご案内</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Silver -->
+          <div id="silver" class="flex flex-col gap-4 items-center fade-up">
+            <img src="src/assets/itop.svg" class="w-20 md:w-24" alt="" />
+            <p class="font-eb text-[18px] md:text-[20px] tracking-[0.22em] font-medium text-nsecondary">SILVER</p>
+            <h2 class="font-noto-serif text-[30px] md:text-[44px] font-semibold tracking-widest text-center text-ink">
+              本日の「銀」買取相場
+            </h2>
+            <p class="text-[16px] md:text-[20px] font-noto-sans text-btext -mt-2">（純度別・店頭査定）</p>
+
+            <div class="w-full grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6 font-noto-sans">
+              <div class="bg-wtext border border-border overflow-hidden rounded-sm shadow-xs">
+                <div class="grid grid-cols-2 items-center">
+                  <div class="bg-btext text-wtext text-[17px] font-bold text-center py-4">Sv1000（純銀）</div>
+                  <div class="text-center text-[15px] md:text-[17px] py-4 font-medium text-btext">当日相場にてご案内</div>
+                </div>
+              </div>
+              <div class="bg-wtext border border-border overflow-hidden rounded-sm shadow-xs">
+                <div class="grid grid-cols-2 items-center">
+                  <div class="bg-btext text-wtext text-[17px] font-bold text-center py-4">Sv925（スターリング）</div>
+                  <div class="text-center text-[15px] md:text-[17px] py-4 font-medium text-btext">当日相場にてご案内</div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
+      </section>
 
-        <!-- Right Image -->
-        <div class="hidden lg:flex justify-center shrink-0">
-          <img src="src/assets/item.png" alt="" class="w-full" />
+      <!-- Contact CTA -->
+      <section class="bg-nsecondary navy-radial px-6 pt-16 lg:pt-20 md:px-12 overflow-hidden">
+        <div class="max-w-360 mx-auto flex flex-col lg:flex-row items-center lg:items-end justify-between gap-10">
+          <div class="hidden lg:flex justify-center shrink-0">
+            <img src="src/assets/staff.png" alt="査定員スタッフ" class="w-auto max-h-80 object-contain" loading="lazy" />
+          </div>
+          <div class="flex-1 text-wtext flex flex-col items-center text-center gap-6 lg:gap-8 max-w-2xl pb-12 lg:pb-16 fade-up">
+            <h2 class="text-[26px] sm:text-[32px] md:text-[36px] font-semibold font-noto-serif leading-tight">
+              まずはお気軽にご相談ください
+            </h2>
+            <p class="text-[15px] md:text-[17px] leading-[1.9] text-wtext/90 font-noto-serif">
+              「査定だけ」「ちょっと聞いてみたいだけ」も大歓迎です。<br class="hidden sm:block" />
+              11年以上の経験をもつ店主が、心を込めてお応えいたします。
+            </p>
+            <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-7 w-full justify-center">
+              <a href="tel:0463716678" class="inline-flex items-center gap-2.5 text-[28px] md:text-[32px] font-medium font-eb tracking-wider hover:text-bprimary transition-colors whitespace-nowrap">
+                <span>0463-71-6678</span>
+              </a>
+              <a href="/contact.html" class="group bg-bprimary hover:bg-bprimary-dark active:scale-[0.98] text-wtext text-[16px] md:text-[17px] font-medium px-8 py-4 rounded-sm flex items-center gap-3 shadow-lg transition-all duration-200 whitespace-nowrap">
+                <span>LINE・Webで相談する</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3h7v7m0-7L10 14m11 7H3V3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="hidden lg:flex justify-center shrink-0">
+            <img src="src/assets/item.png" alt="買取品目イメージ" class="w-auto max-h-80 object-contain" loading="lazy" />
+          </div>
+          <div class="flex lg:hidden justify-center items-end gap-4 w-full">
+            <img src="src/assets/staff.png" alt="査定員スタッフ" class="w-[46%] max-w-44 object-contain" loading="lazy" />
+            <img src="src/assets/item.png" alt="買取品目イメージ" class="w-[46%] max-w-44 object-contain" loading="lazy" />
+          </div>
         </div>
+      </section>
+    </main>
 
-        <!-- Mobile Images -->
-        <div class="flex lg:hidden justify-center items-end w-full mt-6">
-          <img src="src/assets/staff.png" alt="" class="w-[50%] max-w-45" />
-
-          <img src="src/assets/item.png" alt="" class="w-[50%] max-w-45" />
-        </div>
-      </div>
-    </section>
-
-    <footer
-      class="bg-dsecondary text-white relative px-8 lg:px-10 py-14 lg:py-20"
-    >
+    <footer class="bg-dsecondary text-wtext relative px-6 lg:px-10 py-14 lg:py-20 border-t border-white/10">
       <div class="max-w-360 mx-auto">
         <div class="grid lg:grid-cols-[1.4fr_1fr] gap-12">
-          <!-- Left -->
           <div>
-            <!-- Logo -->
-            <div
-              class="flex md:flex-row flex-col justify-start items-center gap-10"
-            >
-              <img src="src/assets/folo.svg" alt="" class="h-12" />
-              <p class="text-[24px] font-semibold font-noto-serif">
-                <span class="text-bprimary">観る</span>ことに、<span
-                  class="text-bprimary"
-                  >真剣</span
-                >
-                です。
-              </p>
+            <div class="flex md:flex-row flex-col justify-start items-center gap-6 md:gap-10">
+              <a href="/" aria-label="買取 蔵の宮 ホーム"><img src="src/assets/folo.svg" alt="買取 蔵の宮" class="h-11 md:h-12 w-auto" /></a>
+              <p class="text-[22px] md:text-[24px] font-semibold font-noto-serif"><span class="text-bprimary">観る</span>ことに、<span class="text-bprimary">真剣</span>です。</p>
             </div>
-
-            <!-- Phone -->
-            <div class="flex md:flex-row flex-col items-center gap-4 mt-10">
-              <h2 class="text-[30px] font-light">
-                <span class="text-[18px]">📞</span> 0463-71-6678
-              </h2>
-
-              <p class="text-[16px] font-noto-sans">
-                <span class="text-lbtext">営業時間 </span> 10:00-18:00 ｜
-                <span class="text-lbtext">定休日</span> 水曜日
-              </p>
+            <div class="flex md:flex-row flex-col items-center gap-4 mt-9">
+              <a href="tel:0463716678" class="inline-flex items-center gap-2 text-[28px] font-eb tracking-wide hover:text-bprimary transition-colors">0463-71-6678</a>
+              <p class="text-[15px] font-noto-sans"><span class="text-lbtext">営業時間</span> 10:00–18:00 ｜ <span class="text-lbtext">定休日</span> 水曜日</p>
             </div>
-
-            <!-- Address -->
-            <div class="mt-8 space-y-3 text-[15px] leading-8 text-[#E5E5E5]">
-              <p class="text-center md:text-left">
-                〒254-0043　 神奈川県平塚市紅谷町12-24 リーフ８
-                １階（湘南スターモール商店街内）
-              </p>
-
-              <p class="text-center md:text-left">
-                <span class="text-lbtext">古物商許可番号</span>
-
-                452680013674
-              </p>
+            <div class="mt-7 space-y-2.5 text-[14.5px] leading-8 text-wtext/85 text-center md:text-left">
+              <p>〒254-0043 神奈川県平塚市紅谷町12-24 リーフ8 1階（湘南スターモール商店街内）</p>
+              <p><span class="text-lbtext mr-2">古物商許可番号</span>452680013674</p>
             </div>
           </div>
-
-          <!-- Right -->
-          <div
-            class="md:grid grid-cols-3 gap-8 lg:border-l border-white/10 lg:pl-12 hidden"
-          >
-            <!-- About -->
+          <div class="hidden md:grid grid-cols-3 gap-8 lg:border-l border-white/10 lg:pl-12 text-[15px]">
             <div>
-              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
-                ABOUT
-              </h3>
-
-              <ul class="space-y-4">
-                <li><a href="#">ご挨拶</a></li>
-
-                <li><a href="#">選ばれる理由</a></li>
-
-                <li><a href="#">店舗のご案内</a></li>
-
-                <li><a href="#">コラム</a></li>
+              <h3 class="text-bprimary font-eb uppercase text-sm tracking-widest mb-5">ABOUT</h3>
+              <ul class="space-y-3.5 text-wtext/85">
+                <li><a href="/about.html" class="hover:text-bprimary transition-colors">ご挨拶</a></li>
+                <li><a href="/#reasons" class="hover:text-bprimary transition-colors">選ばれる理由</a></li>
+                <li><a href="/about.html#access" class="hover:text-bprimary transition-colors">店舗のご案内</a></li>
+                <li><a href="/#column" class="hover:text-bprimary transition-colors">コラム</a></li>
               </ul>
             </div>
-
-            <!-- Service -->
             <div>
-              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
-                SERVICE
-              </h3>
-
-              <ul class="space-y-4">
-                <li><a href="#">買取品目</a></li>
-
-                <li><a href="#">買取実績</a></li>
-
-                <li><a href="#">金相場</a></li>
-
-                <li><a href="#">よくあるご質問</a></li>
+              <h3 class="text-bprimary font-eb uppercase text-sm tracking-widest mb-5">SERVICE</h3>
+              <ul class="space-y-3.5 text-wtext/85">
+                <li><a href="/gold.html" class="hover:text-bprimary transition-colors">買取品目</a></li>
+                <li><a href="/achieve.html" class="hover:text-bprimary transition-colors">買取実績</a></li>
+                <li><a href="/price.html" class="hover:text-bprimary transition-colors">金相場</a></li>
+                <li><a href="/#faq" class="hover:text-bprimary transition-colors">よくあるご質問</a></li>
               </ul>
             </div>
-
-            <!-- Contact -->
             <div>
-              <h3 class="text-[#C68A43] uppercase text-sm tracking-widest mb-6">
-                CONTACT
-              </h3>
-
-              <ul class="space-y-4">
-                <li>
-                  <a href="#" class="flex items-center gap-2">
-                    LINEで相談する ↗
-                  </a>
-                </li>
-
-                <li><a href="#">お電話で相談する</a></li>
-
-                <li><a href="#">お問い合わせフォーム</a></li>
+              <h3 class="text-bprimary font-eb uppercase text-sm tracking-widest mb-5">CONTACT</h3>
+              <ul class="space-y-3.5 text-wtext/85">
+                <li><a href="/contact.html" class="hover:text-bprimary transition-colors">LINEで相談する ↗</a></li>
+                <li><a href="tel:0463716678" class="hover:text-bprimary transition-colors">お電話で相談する</a></li>
+                <li><a href="/contact.html#form" class="hover:text-bprimary transition-colors">お問い合わせフォーム</a></li>
               </ul>
             </div>
           </div>
         </div>
-
-        <!-- Bottom -->
-        <div class="mt-20 text-sm text-lbtext text-center md:text-left">
-          © 買取蔵の宮 All Rights Reserved.
-        </div>
+        <div class="mt-16 pt-6 border-t border-white/10 text-sm text-lbtext text-center md:text-left">© 買取蔵の宮 All Rights Reserved.</div>
       </div>
-
-      <!-- Back to top -->
-      <a href="#top" class="absolute right-5 top-5 lg:right-10 lg:top-6">
-        <img src="src/assets/footer.svg" alt="" />
+      <a href="#top" class="absolute right-5 top-5 lg:right-10 lg:top-6 transition-transform duration-200 hover:-translate-y-1" aria-label="ページの先頭へ戻る">
+        <img src="src/assets/footer.svg" alt="" class="w-11 h-auto" />
       </a>
     </footer>
 
